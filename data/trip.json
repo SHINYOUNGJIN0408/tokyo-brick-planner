@@ -1,0 +1,52 @@
+{
+ "title": {
+  "ko": "도쿄 여행",
+  "en": "Tokyo trip"
+ },
+ "dates": null,
+ "hotel": null,
+ "maps": {
+  "shiba": {
+   "file": "maps/shiba.json",
+   "bounds": {
+    "x0": -1250,
+    "x1": 650,
+    "z0": -900,
+    "z1": 520
+   },
+   "projection": {
+    "lat0": 35.6585639,
+    "lng0": 139.74544,
+    "kx": 90550.8250781057,
+    "kz": 110952.69245551374,
+    "note": "x = (lng - lng0) * kx, z = -(lat - lat0) * kz, meters"
+   }
+  }
+ },
+ "days": [
+  {
+   "day": 1,
+   "file": "days/day1.json",
+   "title": {
+    "ko": "도쿄타워 주변",
+    "en": "Around Tokyo Tower"
+   },
+   "date": null,
+   "map": "shiba"
+  },
+  {
+   "day": 2,
+   "file": null
+  },
+  {
+   "day": 3,
+   "file": null
+  },
+  {
+   "day": 4,
+   "file": null
+  }
+ ],
+ "intro": "media/intro.mp4",
+ "version": "mxxmdb80"
+}
