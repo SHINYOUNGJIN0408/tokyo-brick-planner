@@ -1,48 +1,105 @@
-// Offline support for the trip: once a page, its data and images have loaded,
-// they keep working without a connection.
-// - hashed build files and images: cache first
-// - pages and itinerary JSON: network first, cache as fallback (so January
-//   updates show up on the next online visit)
-// - videos: always from the network (range requests; they are optional extras)
-const CACHE = 'tbp-35e771a241';
+// Offline support for the trip. Installing saves the whole app (every day, map and
+// photo) so tabs that were never opened also work in the subway.
+// - hashed build files, images and maps: cache first (a changed one gets a new address)
+// - pages and itinerary JSON: network first; the saved copy if the network fails or
+//   takes longer than NET_WAIT (weak underground signal)
+// The build (vite.config.js) fills in both constants below.
+const CACHE = 'tbp-7e99167496';
+const PRECACHE = ["assets/index-CYs-AqpM.css","assets/index-DaNailk4.js","data/days/day1.json","data/maps/koenji.json?v=a014d911","data/maps/shiba.json?v=0878fd41","data/maps/shibuya.json?v=1552bc04","data/maps/shimokitazawa.json?v=d3f332a4","data/maps/shinjuku.json?v=82dc333b","data/places.json","data/trip.json","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","./","manifest.webmanifest","media/places/atago-shrine-sm.webp?v=6759e0e7","media/places/atago-shrine.webp?v=486ab3b1","media/places/azabudai-sky-room-sm.webp?v=84230b93","media/places/azabudai-sky-room.webp?v=df383609","media/places/naniwaya-sm.webp?v=5c4c0b8c","media/places/naniwaya.webp?v=f9a6a77c","media/places/sarashina-horii-sm.webp?v=afe17fa3","media/places/sarashina-horii.webp?v=e879eb42","media/places/shiba-park-sm.webp?v=aa019067","media/places/shiba-park.webp?v=e388956e","media/places/teamlab-borderless-sm.webp?v=dba4048d","media/places/teamlab-borderless.webp?v=d6106668","media/places/tokyo-tower-sm.webp?v=e9590f82","media/places/tokyo-tower.webp?v=18a1c87e","media/places/zojoji-sm.webp?v=640ae549","media/places/zojoji.webp?v=fe5477ae"];
+const NET_WAIT = 4000;
+// after one timeout, stop waiting that long for every following request
+const WEAK_WAIT = 400;
+const WEAK_FOR = 30000;
+let weakUntil = 0;
 
-self.addEventListener('install', () => self.skipWaiting());
-self.addEventListener('activate', (event) => {
+self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()),
+    (async () => {
+      const cache = await caches.open(CACHE);
+      const save = async (url) => {
+        if (await cache.match(url)) return; // kept from an install that was cut off
+        const res = await fetch(new Request(url, { cache: 'reload' }));
+        if (!res.ok) throw new Error(`${url}: ${res.status}`);
+        await cache.put(url, res);
+      };
+      const results = await Promise.allSettled(PRECACHE.map(save));
+      // an incomplete install is dropped; the browser retries on the next visit
+      const failed = results.find((r) => r.status === 'rejected');
+      if (failed) throw failed.reason;
+      await self.skipWaiting();
+    })(),
   );
 });
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches
+      .keys()
+      // other apps on the same github.io address share this list, so only touch our own
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('tbp-') && k !== CACHE).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim()),
+  );
+});
+
+// the page asks whether everything is saved
+self.addEventListener('message', (event) => {
+  if (event.data !== 'offline-status') return;
+  event.waitUntil(
+    (async () => {
+      const cache = await caches.open(CACHE);
+      const hits = await Promise.all(PRECACHE.map((url) => cache.match(url)));
+      event.ports[0]?.postMessage({ ready: hits.length > 0 && hits.every(Boolean) });
+    })(),
+  );
+});
+
+async function fromNetwork(event) {
+  const res = await fetch(event.request);
+  if (res.ok) {
+    const copy = res.clone(); // before the page starts reading the body
+    event.waitUntil(caches.open(CACHE).then((c) => c.put(event.request, copy)).catch(() => {}));
+  }
+  return res;
+}
+
+async function cacheFirst(event) {
+  const cache = await caches.open(CACHE);
+  const hit = await cache.match(event.request);
+  if (hit) return hit;
+  try {
+    return await fromNetwork(event);
+  } catch (err) {
+    const older = await cache.match(event.request, { ignoreSearch: true });
+    if (older) return older;
+    throw err;
+  }
+}
+
+async function networkFirst(event) {
+  const cache = await caches.open(CACHE);
+  const network = fromNetwork(event);
+  event.waitUntil(network.catch(() => {}));
+  const saved = async () =>
+    (await cache.match(event.request, { ignoreSearch: true })) ??
+    // the app page may only stand in for a page, never for JSON
+    (event.request.mode === 'navigate' ? await cache.match('./') : undefined);
+  const late = new Promise((resolve) => setTimeout(resolve, Date.now() < weakUntil ? WEAK_WAIT : NET_WAIT, 'late'));
+  try {
+    const first = await Promise.race([network, late]);
+    if (first !== 'late') return first;
+    weakUntil = Date.now() + WEAK_FOR;
+    return (await saved()) ?? (await network);
+  } catch (err) {
+    const hit = await saved();
+    if (hit) return hit;
+    throw err;
+  }
+}
 
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
-  if (url.pathname.endsWith('.mp4')) return;
-
-  const cacheFirst = /\/assets\/|\/media\/|\/icons\//.test(url.pathname);
-  if (cacheFirst) {
-    event.respondWith(
-      caches.match(req).then(
-        (hit) =>
-          hit ||
-          fetch(req).then((res) => {
-            if (res.ok) caches.open(CACHE).then((c) => c.put(req, res.clone()));
-            return res;
-          }),
-      ),
-    );
-    return;
-  }
-  event.respondWith(
-    fetch(req)
-      .then((res) => {
-        if (res.ok) {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(req, copy));
-        }
-        return res;
-      })
-      .catch(() => caches.match(req, { ignoreSearch: true }).then((hit) => hit || caches.match('./'))),
-  );
+  event.respondWith(/\/assets\/|\/media\/|\/icons\/|\/data\/maps\//.test(url.pathname) ? cacheFirst(event) : networkFirst(event));
 });

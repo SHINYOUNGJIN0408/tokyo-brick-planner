@@ -72,11 +72,17 @@
    "verify_reason": "Main Deck closing/last entry differ by source (22:30 vs 23:00/23:30).",
    "coords_source": "OSM relation 4247312",
    "verify_reason_ko": "메인 덱 마감·마지막 입장 시간이 출처마다 다릅니다(22:30 / 23:00 / 23:30).",
+   "maps_query": "東京タワー",
    "media": {
-    "image": "media/places/tokyo-tower.webp?v=f2f02893",
-    "thumb": "media/places/tokyo-tower-sm.webp?v=e29d6715",
-    "video": "media/video/tokyo-tower.mp4?v=0afed85d"
-   }
+    "image": "media/places/tokyo-tower.webp?v=18a1c87e",
+    "thumb": "media/places/tokyo-tower-sm.webp?v=e9590f82",
+    "round": {
+     "zoom": 2,
+     "high": 333,
+     "light": "dusk"
+    }
+   },
+   "map": "shiba"
   },
   {
    "id": "zojoji",
@@ -124,11 +130,17 @@
    "coords_source": "OSM way 744348814",
    "notes_ko": "정문 산게다츠몬은 2025년 4월~2032년 11월 복원 공사 중(본당 출입은 가능). 오나리몬역 3분, 하마마쓰초역 약 10분.",
    "verify_reason_ko": "LiveJapan은 화요일 휴관(보물전·영묘로 추정)이라 하고, 다른 출처는 휴관일이 없다고 합니다.",
+   "maps_query": "増上寺 東京都港区芝公園4-7-35",
    "media": {
-    "image": "media/places/zojoji.webp?v=b11fc19b",
-    "thumb": "media/places/zojoji-sm.webp?v=09786130",
-    "video": "media/video/zojoji.mp4?v=f59b44e9"
-   }
+    "image": "media/places/zojoji.webp?v=fe5477ae",
+    "thumb": "media/places/zojoji-sm.webp?v=640ae549",
+    "round": {
+     "zoom": 5,
+     "high": 36,
+     "light": "day"
+    }
+   },
+   "map": "shiba"
   },
   {
    "id": "shiba-park",
@@ -167,10 +179,15 @@
    "coords_source": "OSM relation 6152722 (Prince Shiba Park lawn, south of Tower)",
    "notes_ko": "잔디밭 너머로 도쿄타워가 트여 보이는 곳. 조조지와 타워를 한 화면에 담을 수 있습니다. 이른 봄 가와즈 벚꽃, 가을 단풍, 밤 조명.",
    "media": {
-    "image": "media/places/shiba-park.webp?v=c9f81a0a",
-    "thumb": "media/places/shiba-park-sm.webp?v=0d7fdb76",
-    "video": "media/video/shiba-park.mp4?v=bb94b1a9"
-   }
+    "image": "media/places/shiba-park.webp?v=e388956e",
+    "thumb": "media/places/shiba-park-sm.webp?v=aa019067",
+    "round": {
+     "zoom": 3.4,
+     "high": 0,
+     "light": "dusk"
+    }
+   },
+   "map": "shiba"
   },
   {
    "id": "atago-shrine",
@@ -215,11 +232,17 @@
    "coords_source": "OSM/Nominatim",
    "notes_ko": "가파른 86계단 \"출세의 돌계단\". 완만한 계단과 엘리베이터도 있습니다(아타고 터널 동쪽). 가미야초역 3번 출구·도라노몬힐즈역에서 약 5분.",
    "verify_reason_ko": "사무소 운영 시간이 출처마다 다릅니다(16:00 / 17:00). 새해에는 시간이 바뀝니다.",
+   "maps_query": "愛宕神社 東京都港区愛宕1-5-3",
    "media": {
-    "image": "media/places/atago-shrine.webp?v=d8496770",
-    "thumb": "media/places/atago-shrine-sm.webp?v=95583a7e",
-    "video": "media/video/atago-shrine.mp4?v=b02bd344"
-   }
+    "image": "media/places/atago-shrine.webp?v=486ab3b1",
+    "thumb": "media/places/atago-shrine-sm.webp?v=6759e0e7",
+    "round": {
+     "zoom": 9,
+     "high": 8,
+     "light": "day"
+    }
+   },
+   "map": "shiba"
   },
   {
    "id": "teamlab-borderless",
@@ -266,11 +289,17 @@
    "verify_reason": "Closed days 'irregular' (GoTokyo) vs 1st/3rd Tue (Tokyo Artbeat); price varies by date.",
    "coords_source": "OSM/Nominatim",
    "verify_reason_ko": "휴관일이 \"부정기\"(GoTokyo)와 \"첫째·셋째 화요일\"(Tokyo Art Beat)로 다릅니다. 가격은 날짜마다 다릅니다.",
+   "maps_query": "チームラボボーダレス 麻布台ヒルズ",
    "media": {
-    "image": "media/places/teamlab-borderless.webp?v=70a55793",
-    "thumb": "media/places/teamlab-borderless-sm.webp?v=a769f82b",
-    "video": "media/video/teamlab-borderless.mp4?v=fae3be39"
-   }
+    "image": "media/places/teamlab-borderless.webp?v=d6106668",
+    "thumb": "media/places/teamlab-borderless-sm.webp?v=dba4048d",
+    "round": {
+     "zoom": 4.5,
+     "high": 43,
+     "light": "day"
+    }
+   },
+   "map": "shiba"
   },
   {
    "id": "azabudai-sky-room",
@@ -315,11 +344,17 @@
    "coords_source": "OSM Mori JP Tower",
    "notes_ko": "도쿄타워를 가까이서 보는 전망. 해 질 녘과 밤이 좋습니다.",
    "verify_reason_ko": "운영 시간과 요금이 블로그 한 곳에서 나온 정보입니다.",
+   "maps_query": "ヒルズハウス スカイルーム カフェ＆バー 麻布台ヒルズ",
    "media": {
-    "image": "media/places/azabudai-sky-room.webp?v=1f12df0d",
-    "thumb": "media/places/azabudai-sky-room-sm.webp?v=4b65445e",
-    "video": "media/video/azabudai-sky-room.mp4?v=26733f46"
-   }
+    "image": "media/places/azabudai-sky-room.webp?v=df383609",
+    "thumb": "media/places/azabudai-sky-room-sm.webp?v=84230b93",
+    "round": {
+     "zoom": 1.9,
+     "high": 330,
+     "light": "night"
+    }
+   },
+   "map": "shiba"
   },
   {
    "id": "arabica-azabudai",
@@ -355,7 +390,9 @@
    "verify_reason": "Sources from 2023.",
    "coords_source": "OSM node 14097882249",
    "notes_ko": "가든 플라자 지하 1층에 2호점이 있습니다.",
-   "verify_reason_ko": "2023년 출처입니다."
+   "verify_reason_ko": "2023년 출처입니다.",
+   "maps_query": "% ARABICA 麻布台ヒルズ タワープラザ",
+   "map": "shiba"
   },
   {
    "id": "sarashina-horii",
@@ -426,13 +463,19 @@
     "https://japantravel.navitime.com/en/area/jp/spot/02301-1401310n/"
    ],
    "verify": false,
-   "coords_source": "GSI address geocoder, block level (元麻布3-11-4)",
+   "coords_source": "GSI address geocoder, block level (元麻布3-11-4); checked 2026-12-23 against OSM node 4842657327 (about 5 m away)",
    "notes_ko": "하얀 메밀국수 \"사라시나 소바\"의 노포.",
+   "maps_query": "総本家 更科堀井 麻布十番本店 東京都港区元麻布3-11-4",
    "media": {
-    "image": "media/places/sarashina-horii.webp?v=0bd9c76f",
-    "thumb": "media/places/sarashina-horii-sm.webp?v=d91c9183",
-    "video": "media/video/sarashina-horii.mp4?v=ac22f518"
-   }
+    "image": "media/places/sarashina-horii.webp?v=e879eb42",
+    "thumb": "media/places/sarashina-horii-sm.webp?v=afe17fa3",
+    "round": {
+     "zoom": 9,
+     "high": 23,
+     "light": "day"
+    }
+   },
+   "map": "shiba"
   },
   {
    "id": "naniwaya",
@@ -474,11 +517,844 @@
    "coords_source": "GSI address geocoder, block level (麻布十番1-8-14)",
    "notes_ko": "타이야키 원조 가게(1909년 창업). 전화 03-3583-4975.",
    "verify_reason_ko": "오픈 시간이 출처마다 다릅니다(Time Out 10:00 / 타베로그 11:00).",
+   "maps_query": "浪花家総本店 東京都港区麻布十番1-8-14",
    "media": {
-    "image": "media/places/naniwaya.webp?v=3a9f5f65",
-    "thumb": "media/places/naniwaya-sm.webp?v=36c76265",
-    "video": "media/video/naniwaya.mp4?v=71f2b309"
-   }
+    "image": "media/places/naniwaya.webp?v=f9a6a77c",
+    "thumb": "media/places/naniwaya-sm.webp?v=5c4c0b8c",
+    "round": {
+     "zoom": 9,
+     "high": 20,
+     "light": "day"
+    }
+   },
+   "map": "shiba"
+  },
+  {
+   "id": "beams-shibuya",
+   "name": {
+    "ko": "빔즈 시부야",
+    "ja": "ビームス メン 渋谷",
+    "en": "BEAMS MEN SHIBUYA"
+   },
+   "category": "select",
+   "address_ja": "東京都渋谷区神南1-15-1",
+   "lat": 35.6638016,
+   "lng": 139.6997426,
+   "coords_source": "OSM node 3606411410",
+   "video_s": 59,
+   "reason_ko": "시부야역 위쪽으로 걸어서 10분 이내예요. 1층보다 2층이 넓고 볼 게 훨씬 많아요. 2층 한쪽에는 클래식하고 빈티지한 느낌의 빔즈 플러스가 있어요.",
+   "maps_query": "ビームス メン 渋谷 東京都渋谷区神南1-15-1",
+   "hours": [
+    {
+     "open": "11:00",
+     "close": "20:00"
+    }
+   ],
+   "closed_ko": "부정기 휴무",
+   "hours_sources": [
+    "https://www.beams.co.jp/en/shop/s/"
+   ],
+   "exits": [
+    {
+     "station": "stn-shibuya",
+     "name": "B1 출구",
+     "min": 6,
+     "source": "https://map.yahoo.co.jp/v3/place/HeYtxCTyhBc"
+    }
+   ],
+   "sources": [
+    "https://www.fashion-press.net/maps/29097"
+   ],
+   "map": "shibuya"
+  },
+  {
+   "id": "pilgrim-surf-supply",
+   "name": {
+    "ko": "필그림 서프+서플라이",
+    "ja": "ピルグリム サーフ+サプライ",
+    "en": "Pilgrim Surf+Supply"
+   },
+   "category": "select",
+   "address_ja": "東京都渋谷区神南1-14-7 1F",
+   "lat": 35.6636899,
+   "lng": 139.699921,
+   "coords_source": "OSM node 4481791292",
+   "video_s": 91,
+   "reason_ko": "빔즈 시부야 건너편에 있는, 서핑을 바탕으로 한 뉴욕발 셀렉샵이에요. 빔즈에 간 김에 함께 둘러보기 좋아요.",
+   "maps_query": "ピルグリム サーフ+サプライ 東京都渋谷区神南1-14-7",
+   "hours": [
+    {
+     "open": "11:00",
+     "close": "20:00"
+    }
+   ],
+   "closed_ko": "부정기 휴무",
+   "hours_sources": [
+    "https://www.beams.co.jp/en/shop/pss/"
+   ],
+   "exits": [
+    {
+     "station": "stn-shibuya",
+     "name": "B1 출구",
+     "min": 5,
+     "source": "https://map.yahoo.co.jp/v3/place/pkqDG0qdNB2"
+    }
+   ],
+   "sources": [
+    "https://www.fashion-press.net/maps/38655",
+    "https://www.beams.co.jp/en/shop/pss/"
+   ],
+   "map": "shibuya"
+  },
+  {
+   "id": "blue-bottle-shibuya",
+   "name": {
+    "ko": "블루보틀 시부야 카페",
+    "ja": "ブルーボトルコーヒー 渋谷カフェ",
+    "en": "Blue Bottle Coffee Shibuya Cafe"
+   },
+   "category": "cafe",
+   "address_ja": "東京都渋谷区神南1-7-3 (北谷公園)",
+   "lat": 35.6640622,
+   "lng": 139.6995234,
+   "coords_source": "middle of the cafe in the city's 3D data (PLATEAU), at the west side of Kitaya Park (OSM way 138576906)",
+   "video_s": 101,
+   "reason_ko": "빔즈 바로 위쪽 작은 공원에 있어요. 쇼핑하다 조금 힘들 때 커피 한잔 들고 쉬기 좋아요.",
+   "maps_query": "ブルーボトルコーヒー 渋谷カフェ 東京都渋谷区神南1-7-3",
+   "hours": [
+    {
+     "open": "08:00",
+     "close": "20:00"
+    }
+   ],
+   "closed_ko": "휴무일은 찾지 못했어요",
+   "hours_sources": [
+    "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/blue-bottle-coffee-shibuya-cafe"
+   ],
+   "exits": [
+    {
+     "station": "stn-shibuya",
+     "name": "B1 출구",
+     "min": 6,
+     "source": "https://map.yahoo.co.jp/v3/place/ftuj8L5Dk2o"
+    }
+   ],
+   "sources": [
+    "https://www.timeout.jp/tokyo/ja/レストラン/blue-bottle-coffee-shibuya-cafe",
+    "https://www.fashionsnap.com/article/2021-04-02/bluebottlecoffee-shibuya/"
+   ],
+   "map": "shibuya"
+  },
+  {
+   "id": "miyashita-park",
+   "name": {
+    "ko": "미야시타 파크",
+    "ja": "ミヤシタパーク",
+    "en": "MIYASHITA PARK"
+   },
+   "category": "mall",
+   "address_ja": "東京都渋谷区神宮前6-20-10",
+   "lat": 35.6619199,
+   "lng": 139.7017561,
+   "coords_source": "OSM way 116806278",
+   "video_s": 121,
+   "reason_ko": "여기서 출발해 캣스트리트를 지나 오모테산도와 하라주쿠로 가는 코스를 추천해요. 루프탑과 그 앞 야외 술집 거리도 좋아요.",
+   "maps_query": "ミヤシタパーク 東京都渋谷区神宮前6-20-10",
+   "hours": [
+    {
+     "open": "11:00",
+     "close": "21:00"
+    }
+   ],
+   "closed_ko": "매장마다 달라요",
+   "hours_note_ko": "매장 시간이에요. 다른 매장도 있고, 식당은 23시까지인 곳이 있어요.",
+   "hours_sources": [
+    "https://www.miyashita-park.tokyo/access/"
+   ],
+   "exits": [
+    {
+     "station": "stn-shibuya",
+     "name": "A7 출구",
+     "min": 2,
+     "source": "https://map.yahoo.co.jp/v3/place/uQ9PJwkExSU"
+    },
+    {
+     "station": "stn-shibuya",
+     "name": "JR 하치코 출구(ハチ公口)",
+     "min": 3,
+     "source": "https://mynichijo.com/265.html"
+    },
+    {
+     "station": "stn-meiji-jingumae",
+     "name": "7번 출구",
+     "min": 8,
+     "source": "https://www.miyashita-park.tokyo/access/"
+    }
+   ],
+   "sources": [
+    "https://www.miyashita-park.tokyo"
+   ],
+   "map": "shibuya"
+  },
+  {
+   "id": "journal-standard-omotesando",
+   "name": {
+    "ko": "저널 스탠다드",
+    "ja": "ジャーナル スタンダード 表参道メンズ店",
+    "en": "JOURNAL STANDARD Omotesando Men's"
+   },
+   "category": "select",
+   "address_ja": "東京都渋谷区神宮前5-25-4 BARCAビル1F・2F",
+   "lat": 35.665437,
+   "lng": 139.70449,
+   "coords_source": "fashion-press.net/maps/59298",
+   "video_s": 141,
+   "reason_ko": "캣스트리트로 올라가는 길에 있어요. 빔즈와 분위기가 비슷한 일본의 유명 편집샵이에요.",
+   "note_ko": "영상에는 지점 이름이 나오지 않아요. 설명대로 캣스트리트에 있는 오모테산도 남성점으로 표시했어요.",
+   "maps_query": "ジャーナルスタンダード 表参道メンズ店 東京都渋谷区神宮前5-25-4",
+   "hours": [
+    {
+     "open": "11:00",
+     "close": "20:00"
+    }
+   ],
+   "closed_ko": "부정기 휴무",
+   "hours_note_ko": "19시까지라는 안내도 있어요.",
+   "hours_sources": [
+    "https://baycrews.jp/store/detail/2519"
+   ],
+   "exits": [
+    {
+     "station": "stn-meiji-jingumae",
+     "name": "엘리베이터 출구",
+     "min": 5,
+     "source": "https://map.yahoo.co.jp/v3/place/SuunyPyDkpY"
+    }
+   ],
+   "sources": [
+    "https://www.fashion-press.net/maps/59298",
+    "https://prtimes.jp/main/html/rd/p/000002505.000011498.html"
+   ],
+   "map": "shibuya"
+  },
+  {
+   "id": "ragtag-harajuku",
+   "name": {
+    "ko": "래그태그 하라주쿠",
+    "ja": "RAGTAG 原宿店",
+    "en": "RAGTAG Harajuku"
+   },
+   "category": "used",
+   "address_ja": "東京都渋谷区神宮前5-17-9 ヒューリック神宮前1F・2F",
+   "lat": 35.6657,
+   "lng": 139.7052213,
+   "coords_source": "OSM way 138960280 (building at 17-9)",
+   "video_s": 148,
+   "reason_ko": "캣스트리트에 있는 크고 유명한 세컨핸드 샵이에요. 디자이너 브랜드와 명품을 좀 더 싸게 살 수 있고, 브랜드가 다양하고 상태도 좋아요.",
+   "note_ko": "2023년 12월에 옮긴 지금 주소로 표시했어요. 영상은 캣스트리트를 올라가다 왼쪽이라고 하는데, 그건 옮기기 전 자리와 맞아요.",
+   "maps_query": "RAGTAG 原宿店 東京都渋谷区神宮前5-17-9",
+   "hours": [
+    {
+     "open": "11:00",
+     "close": "20:00"
+    }
+   ],
+   "closed_ko": "연말연시 휴무",
+   "hours_sources": [
+    "https://www.ragtag.jp/shop/"
+   ],
+   "exits": [
+    {
+     "station": "stn-meiji-jingumae",
+     "name": "4번 출구",
+     "min": 4,
+     "source": "https://www.ragtag.jp/real-store/0000000001"
+    },
+    {
+     "station": "stn-omotesando",
+     "name": "A1 출구",
+     "min": 7,
+     "source": "https://www.ragtag.jp/real-store/0000000001"
+    },
+    {
+     "station": "stn-harajuku",
+     "name": "오모테산도 출구(表参道口)",
+     "min": 8,
+     "source": "https://www.ragtag.jp/real-store/0000000001"
+    }
+   ],
+   "sources": [
+    "https://www.ragtag.jp/blog/official/2023/12/07/1212/",
+    "https://corp.world.co.jp/news/company/2023/7456/",
+    "https://www.gltjp.com/ja/directory/item/14230/"
+   ],
+   "map": "shibuya"
+  },
+  {
+   "id": "omotesando-hills",
+   "name": {
+    "ko": "오모테산도 힐즈",
+    "ja": "表参道ヒルズ",
+    "en": "Omotesando Hills"
+   },
+   "category": "mall",
+   "address_ja": "東京都渋谷区神宮前4-12-10",
+   "lat": 35.6672991,
+   "lng": 139.7085234,
+   "coords_source": "OSM way 139070534",
+   "video_s": 166,
+   "reason_ko": "캣스트리트를 벗어나면 나오는 기준점이에요. 명품 매장이 많은 동네이고, 랄프로렌도 이 근처에 있어요.",
+   "maps_query": "表参道ヒルズ 東京都渋谷区神宮前4-12-10",
+   "hours": [
+    {
+     "open": "11:00",
+     "close": "20:00"
+    }
+   ],
+   "closed_ko": "1년에 사흘쯤 휴관",
+   "hours_note_ko": "매장 시간이에요. 식당은 더 늦게까지 열어요.",
+   "hours_sources": [
+    "https://www.timeout.jp/tokyo/ja/%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0/omotesandohills"
+   ],
+   "exits": [
+    {
+     "station": "stn-omotesando",
+     "name": "A2 출구",
+     "min": 2,
+     "source": "https://gltjp.com/en/directory/item/11059"
+    },
+    {
+     "station": "stn-meiji-jingumae",
+     "name": "5번 출구",
+     "min": 3,
+     "source": "https://gltjp.com/en/directory/item/11059"
+    }
+   ],
+   "sources": [
+    "http://www.omotesandohills.com"
+   ],
+   "map": "shibuya"
+  },
+  {
+   "id": "ralph-lauren-omotesando",
+   "name": {
+    "ko": "랄프로렌 오모테산도",
+    "ja": "ラルフ ローレン 表参道",
+    "en": "Ralph Lauren Omotesando"
+   },
+   "category": "shop",
+   "address_ja": "東京都渋谷区神宮前4-25-15",
+   "lat": 35.6680162,
+   "lng": 139.7072446,
+   "coords_source": "OSM node 701819631",
+   "video_s": 220,
+   "reason_ko": "옷을 좋아하든 아니든 꼭 가 볼 곳으로 꼽아요. 랄프로렌의 집이 컨셉이라 계산대가 없어요. 커피 줄은 굳이 서지 말고 매장을 구경하라고 해요.",
+   "maps_query": "ラルフ ローレン 表参道 東京都渋谷区神宮前4-25-15",
+   "hours": [
+    {
+     "open": "11:00",
+     "close": "20:00"
+    }
+   ],
+   "closed_ko": "부정기 휴무",
+   "hours_note_ko": "금·토요일은 21시까지라는 안내도 있어요.",
+   "hours_sources": [
+    "https://www.fashion-press.net/maps/15233",
+    "https://4travel.jp/dm_shisetsu/11292670"
+   ],
+   "exits": [
+    {
+     "station": "stn-meiji-jingumae",
+     "name": "엘리베이터 출구",
+     "min": 3,
+     "source": "http://www.omotesando-info.com/shop/gourmet/shop/ralphscoffee-omotesando.html"
+    },
+    {
+     "station": "stn-omotesando",
+     "name": "A2 출구",
+     "min": 5,
+     "source": "http://www.omotesando-info.com/shop/gourmet/shop/ralphscoffee-omotesando.html"
+    }
+   ],
+   "sources": [
+    "https://www.ralphlauren.global/flagship-stores/tokyo/70701450",
+    "https://omotesando.or.jp/shop/163/"
+   ],
+   "map": "shibuya"
+  },
+  {
+   "id": "rrl-omotesando",
+   "name": {
+    "ko": "더블알엘(RRL)",
+    "ja": "ダブルアールエル",
+    "en": "Double RL"
+   },
+   "category": "shop",
+   "address_ja": "東京都渋谷区神宮前4-25-15 (ラルフ ローレン 表参道)",
+   "lat": 35.6680959,
+   "lng": 139.7072538,
+   "coords_source": "OSM way 139043572 (centre of the Ralph Lauren building)",
+   "video_s": 300,
+   "reason_ko": "랄프로렌 안쪽으로 더 들어가거나 뒷문으로 가면 바로 나와요. 비싸고 하드한 스타일도 많지만 공간이 멋있어서 누구에게나 추천해요.",
+   "note_ko": "따로 나온 주소가 없고 랄프로렌 오모테산도 안의 브랜드로 안내되어 있어서, 같은 건물에 표시했어요.",
+   "maps_query": "ラルフ ローレン 表参道 RRL 東京都渋谷区神宮前4-25-15",
+   "hours": [
+    {
+     "open": "11:00",
+     "close": "20:00"
+    }
+   ],
+   "closed_ko": "부정기 휴무",
+   "hours_note_ko": "랄프 로렌 오모테산도의 시간이에요. 금·토요일은 21시까지라는 안내도 있어요.",
+   "hours_sources": [
+    "https://www.fashion-press.net/maps/15233",
+    "https://4travel.jp/dm_shisetsu/11292670"
+   ],
+   "exits": [
+    {
+     "station": "stn-meiji-jingumae",
+     "name": "엘리베이터 출구",
+     "min": 3,
+     "source": "http://www.omotesando-info.com/shop/gourmet/shop/ralphscoffee-omotesando.html"
+    },
+    {
+     "station": "stn-omotesando",
+     "name": "A2 출구",
+     "min": 5,
+     "source": "http://www.omotesando-info.com/shop/gourmet/shop/ralphscoffee-omotesando.html"
+    }
+   ],
+   "sources": [
+    "https://omotesando.or.jp/shop/163/",
+    "https://www.ralphlauren.global/flagship-stores/tokyo/70701450"
+   ],
+   "map": "shibuya"
+  },
+  {
+   "id": "real-mccoys-tokyo",
+   "name": {
+    "ko": "리얼 맥코이",
+    "ja": "ザ・リアルマッコイズ東京",
+    "en": "The Real McCoy's Tokyo"
+   },
+   "category": "shop",
+   "address_ja": "東京都渋谷区神宮前6-25-8 神宮前コーポラスB1F",
+   "lat": 35.6661188,
+   "lng": 139.7033078,
+   "coords_source": "OSM node 11515166519",
+   "video_s": 391,
+   "reason_ko": "사지 않더라도 꼭 가 보라는 지하 매장이에요. 입구에 황소 머리가 있고, A-2 항공 자켓 같은 복각 의류가 박물관처럼 깔려 있어요.",
+   "maps_query": "ザ・リアルマッコイズ東京 東京都渋谷区神宮前6-25-8",
+   "hours": [
+    {
+     "open": "12:00",
+     "close": "20:00"
+    }
+   ],
+   "closed_ko": "정기 휴무 없음",
+   "hours_sources": [
+    "https://www.timeout.com/tokyo/shopping/the-real-mccoys"
+   ],
+   "exits": [
+    {
+     "station": "stn-meiji-jingumae",
+     "name": "7번 출구",
+     "min": 4,
+     "source": "https://www.timeout.com/tokyo/shopping/the-real-mccoys"
+    }
+   ],
+   "sources": [
+    "https://www.timeout.jp/tokyo/ja/ショッピング/ザ・リアルマッコイズ東京",
+    "https://www.timeout.com/tokyo/shopping/the-real-mccoys"
+   ],
+   "map": "shibuya"
+  },
+  {
+   "id": "junky-special",
+   "name": {
+    "ko": "정키 스페셜",
+    "ja": "ジャンキースペシャル",
+    "en": "JUNKY SPECIAL"
+   },
+   "category": "select",
+   "address_ja": "東京都新宿区歌舞伎町2-46-5 KM新宿ビル1F",
+   "lat": 35.6975609,
+   "lng": 139.700606,
+   "coords_source": "OSM way 153129264 (KM Shinjuku Building)",
+   "video_s": 333,
+   "reason_ko": "세이부신주쿠역 북쪽 출구 건너편이에요. 버즈릭슨, 슈가케인, 선서프 같은 브랜드를 제대로 모은 아메카지 셀렉샵이에요. 매장 분위기도 멋있어요.",
+   "maps_query": "ジャンキースペシャル 東京都新宿区歌舞伎町2-46-5",
+   "hours": [
+    {
+     "open": "11:00",
+     "close": "20:00"
+    }
+   ],
+   "closed_days": [
+    "dec_31",
+    "jan_1"
+   ],
+   "closed_ko": "정기 휴무 없음(12월 31일과 1월 1일은 쉬었어요)",
+   "hours_sources": [
+    "http://junkyspecial.com/",
+    "https://ameblo.jp/junkyspecial/entry-12408674342.html"
+   ],
+   "exits": [
+    {
+     "station": "stn-seibu-shinjuku",
+     "name": "북쪽 출구(北口)",
+     "min": 1,
+     "source": "http://junkyspecial.com/"
+    },
+    {
+     "station": "stn-shinjuku",
+     "name": "JR 동쪽 출구(東口)",
+     "min": 12,
+     "source": "https://tfc-group.co.jp/works-store/work-903/"
+    }
+   ],
+   "sources": [
+    "https://www.toyo-enterprise.co.jp/shoplist/"
+   ],
+   "map": "shinjuku"
+  },
+  {
+   "id": "beams-shinjuku",
+   "name": {
+    "ko": "빔즈 신주쿠",
+    "ja": "ビームス 新宿",
+    "en": "BEAMS Shinjuku"
+   },
+   "category": "select",
+   "unconfirmed": true,
+   "video_s": 175,
+   "reason_ko": "빔즈 시부야보다 조금 넓고 여성 라인 빔즈 보이가 있어요. 시부야와 신주쿠가 비슷하게 좋으니 동선이 가까운 곳으로 가면 돼요.",
+   "unconfirmed_reason_ko": "영상이 신주쿠의 어느 빔즈인지 말하지 않아요. 설명에 맞을 만한 매장이 두 곳이라 지도에 꽂지 않았어요.",
+   "candidates": [
+    {
+     "name": "빔즈 재팬",
+     "address_ja": "東京都新宿区新宿3-32-6",
+     "maps_query": "ビームス ジャパン 東京都新宿区新宿3-32-6"
+    },
+    {
+     "name": "빔즈 루미네 에스트 신주쿠",
+     "address_ja": "東京都新宿区新宿3-38-1 ルミネエスト新宿B2F",
+     "maps_query": "ビームス ルミネエスト新宿 東京都新宿区新宿3-38-1"
+    }
+   ],
+   "sources": [
+    "https://www.fashion-press.net/maps/13134",
+    "https://www.fashion-press.net/maps/29146"
+   ],
+   "map": "shinjuku"
+  },
+  {
+   "id": "big-time-shimokitazawa",
+   "name": {
+    "ko": "빅 타임 시모키타자와",
+    "ja": "BIG TIME 下北沢店",
+    "en": "BIG TIME Shimokitazawa"
+   },
+   "category": "used",
+   "address_ja": "東京都世田谷区北沢2-26-15 1F・2F",
+   "lat": 35.6626871,
+   "lng": 139.6664586,
+   "coords_source": "map on the GLTJP page below, inside OSM way 154418827 (so is OSM node 4652120901, BIG TIME)",
+   "video_s": 506,
+   "reason_ko": "크고 무난하게 둘러보기 좋은 빈티지 체인이에요.",
+   "maps_query": "BIG TIME 下北沢店 東京都世田谷区北沢2-26-15",
+   "hours": [
+    {
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "open": "11:00",
+     "close": "20:00"
+    },
+    {
+     "days": [
+      "sat",
+      "sun",
+      "holiday"
+     ],
+     "open": "11:00",
+     "close": "21:00"
+    }
+   ],
+   "closed_ko": "정기 휴무 없음",
+   "hours_sources": [
+    "https://bigtime.jp/",
+    "https://www.gltjp.com/ja/directory/item/14293/"
+   ],
+   "exits": [
+    {
+     "station": "stn-shimokitazawa",
+     "name": "서쪽 출구(西口) 북쪽",
+     "min": 2,
+     "source": "https://map.yahoo.co.jp/v3/place/5fwyV1r6MP6"
+    }
+   ],
+   "sources": [
+    "https://www.gltjp.com/ja/directory/item/14293/"
+   ],
+   "map": "shimokitazawa"
+  },
+  {
+   "id": "flamingo-shimokitazawa",
+   "name": {
+    "ko": "플라밍고 시모키타자와",
+    "ja": "Flamingo 下北沢店",
+    "en": "Flamingo Shimokitazawa"
+   },
+   "category": "used",
+   "address_ja": "東京都世田谷区北沢2-25-12 リサビル1F",
+   "lat": 35.662708,
+   "lng": 139.6670433,
+   "coords_source": "OSM node 10936453606",
+   "video_s": 506,
+   "reason_ko": "빅 타임과 함께, 크고 무난하게 좋았던 빈티지 체인으로 꼽아요.",
+   "note_ko": "영상에는 지점 이름이 나오지 않아요. 시모키타자와에 지점이 여러 곳이라 대표 지점인 시모키타자와점으로 표시했어요.",
+   "maps_query": "Flamingo 下北沢店 東京都世田谷区北沢2-25-12",
+   "hours": [
+    {
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "open": "12:00",
+     "close": "21:00"
+    },
+    {
+     "days": [
+      "sat",
+      "sun",
+      "holiday"
+     ],
+     "open": "11:00",
+     "close": "21:00"
+    }
+   ],
+   "closed_ko": "부정기 휴무",
+   "hours_note_ko": "20시까지라는 안내도 있어요.",
+   "hours_sources": [
+    "https://www.fashion-press.net/maps/14149",
+    "https://www.furuginavi.com/shop/flamingos/"
+   ],
+   "exits": [
+    {
+     "station": "stn-shimokitazawa",
+     "name": "서쪽 출구(西口) 북쪽",
+     "min": 2,
+     "source": "https://matsugeblog.com/datecourse/828"
+    }
+   ],
+   "sources": [
+    "https://www.gltjp.com/ja/article/item/21240/",
+    "https://www.timeout.com/tokyo/shopping/flamingo-shimokitazawa"
+   ],
+   "map": "shimokitazawa"
+  },
+  {
+   "id": "big-time-koenji",
+   "name": {
+    "ko": "빅 타임 코엔지",
+    "ja": "BIG TIME 高円寺店",
+    "en": "BIG TIME Koenji"
+   },
+   "category": "used",
+   "address_ja": "東京都杉並区高円寺南4-25-3 1F・2F",
+   "lat": 35.7043464,
+   "lng": 139.6490394,
+   "coords_source": "OSM node 4868598823",
+   "video_s": 559,
+   "reason_ko": "시모키타자와에 이어 코엔지에서도 꽤 괜찮다고 꼽는 빈티지샵이에요.",
+   "maps_query": "BIG TIME 高円寺店 東京都杉並区高円寺南4-25-3",
+   "hours": [
+    {
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu"
+     ],
+     "open": "11:00",
+     "close": "20:00"
+    },
+    {
+     "days": [
+      "fri",
+      "sat",
+      "sun",
+      "holiday"
+     ],
+     "open": "11:00",
+     "close": "21:00"
+    }
+   ],
+   "closed_ko": "정기 휴무 없음",
+   "hours_note_ko": "11시 30분부터라는 옛 안내도 있어요.",
+   "hours_sources": [
+    "https://koenji-depart.com/shop_info/big-time/"
+   ],
+   "exits": [
+    {
+     "station": "stn-koenji",
+     "name": "남쪽 출구(南口)",
+     "min": 2,
+     "source": "https://www.navitime.co.jp/poi/access?spot=02022-1126191"
+    }
+   ],
+   "sources": [
+    "https://aumo.jp/articles/18059",
+    "https://www.koenji-pal.jp/shop/008"
+   ],
+   "map": "koenji"
+  },
+  {
+   "id": "militaria-koenji",
+   "name": {
+    "ko": "밀리타리아",
+    "ja": "militaria",
+    "en": "militaria"
+   },
+   "category": "used",
+   "address_ja": "東京都杉並区高円寺南3-57-3 1F",
+   "lat": 35.703768,
+   "lng": 139.6483061,
+   "coords_source": "map on the san-tatsu page below, inside OSM way 376654170 (BELLECREST)",
+   "video_s": 562,
+   "reason_ko": "밀리터리 의류를 주로 다루는 샵이에요.",
+   "maps_query": "militaria 東京都杉並区高円寺南3-57-3",
+   "hours": [
+    {
+     "open": "14:00",
+     "close": "20:00"
+    }
+   ],
+   "closed_ko": "부정기 휴무(연말연시는 쉬어요)",
+   "hours_sources": [
+    "https://san-tatsu.jp/spots/490750/"
+   ],
+   "exits": [
+    {
+     "station": "stn-koenji",
+     "name": "남쪽 출구(南口)",
+     "min": 3,
+     "source": "https://map.yahoo.co.jp/v3/place/2_cfXr6stIQ"
+    }
+   ],
+   "sources": [
+    "https://militariatky.thebase.in/about",
+    "https://san-tatsu.jp/spots/490750/"
+   ],
+   "map": "koenji"
+  },
+  {
+   "id": "safari-2-koenji",
+   "name": {
+    "ko": "사파리 2호점",
+    "ja": "SAFARI 2号店",
+    "en": "SAFARI No. 2"
+   },
+   "category": "used",
+   "address_ja": "東京都杉並区高円寺南3-47-8 高円寺ニューナショナルコート1F",
+   "lat": 35.7038028,
+   "lng": 139.6479341,
+   "coords_source": "map on the shop's own page below, inside OSM way 46767223",
+   "video_s": 564,
+   "reason_ko": "컨셉별로 나뉜 사파리 지점 가운데 랄프로렌과 더블알엘(RRL)을 주로 다뤄요. 20대 후반~30대 초반 남성이 좋아할 만한 샵이에요.",
+   "guess_ko": "매장 앞모습 사진을 찾지 못해서 입구와 간판은 지어냈어요. 나머지는 이 건물의 사진을 보고 만들었어요.",
+   "maps_query": "SAFARI 2号店 東京都杉並区高円寺南3-47-8",
+   "hours": [
+    {
+     "open": "13:00",
+     "close": "20:00"
+    }
+   ],
+   "closed_ko": "정기 휴무 없음(연말연시는 쉬어요)",
+   "hours_sources": [
+    "https://e-safari.co.jp/store/",
+    "https://doppry.net/safari2nd-koenji/"
+   ],
+   "exits": [
+    {
+     "station": "stn-koenji",
+     "name": "남쪽 출구(南口)",
+     "min": 4,
+     "source": "https://map.yahoo.co.jp/v3/place/LhVXxkKd4p-"
+    }
+   ],
+   "sources": [
+    "https://e-safari.co.jp/pages/safari-second-store"
+   ],
+   "map": "koenji"
+  },
+  {
+   "id": "tensuke-koenji",
+   "name": {
+    "ko": "텐스케",
+    "ja": "天すけ",
+    "en": "Tensuke"
+   },
+   "category": "restaurant",
+   "address_ja": "東京都杉並区高円寺北3-22-7 プラザ高円寺1F",
+   "lat": 35.7058411,
+   "lng": 139.6487729,
+   "coords_source": "OSM node 4365382491",
+   "video_s": 581,
+   "reason_ko": "코엔지에서 식사로 추천하는 텐동집이에요. 소스 대신 설탕을 뿌려 주니, 단 게 싫으면 조금 빼 달라고 하면 돼요.",
+   "maps_query": "天すけ 東京都杉並区高円寺北3-22-7",
+   "hours": [
+    {
+     "part": "평일 점심",
+     "days": [
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "open": "12:00",
+     "close": "14:00"
+    },
+    {
+     "part": "주말·공휴일 점심",
+     "days": [
+      "sat",
+      "sun",
+      "holiday"
+     ],
+     "open": "12:00",
+     "close": "15:00"
+    }
+   ],
+   "closed_days": [
+    "mon"
+   ],
+   "closed_ko": "월요일(공휴일이면 다음 날인 화요일)",
+   "hours_note_ko": "저녁(18~22시)에도 연다는 안내가 있지만 출처마다 달라요. 점심은 예약을 받지 않아 줄을 서요.",
+   "hours_sources": [
+    "https://r.gnavi.co.jp/sjhwje4k0000/",
+    "https://serino.work/2024/10/07/kouennjitennsuke/"
+   ],
+   "exits": [
+    {
+     "station": "stn-koenji",
+     "name": "북쪽 출구(北口)",
+     "min": 2,
+     "source": "https://aumo.jp/articles/19639"
+    }
+   ],
+   "sources": [
+    "https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/tensuke"
+   ],
+   "map": "koenji"
   }
  ],
  "stations": [
@@ -506,7 +1382,8 @@
     "Tokyo Metro Hibiya"
    ],
    "lat": 35.662964,
-   "lng": 139.7450477
+   "lng": 139.7450477,
+   "map": "shiba"
   },
   {
    "id": "stn-azabu-juban",
@@ -520,7 +1397,8 @@
     "Tokyo Metro Namboku"
    ],
    "lat": 35.6559367,
-   "lng": 139.7369124
+   "lng": 139.7369124,
+   "map": "shiba"
   },
   {
    "id": "stn-akabanebashi",
@@ -533,7 +1411,8 @@
     "Toei Oedo"
    ],
    "lat": 35.6550406,
-   "lng": 139.7439828
+   "lng": 139.7439828,
+   "map": "shiba"
   },
   {
    "id": "stn-onarimon",
@@ -546,7 +1425,123 @@
     "Toei Mita"
    ],
    "lat": 35.6608011,
-   "lng": 139.7513591
+   "lng": 139.7513591,
+   "map": "shiba"
+  },
+  {
+   "id": "stn-shibuya",
+   "name": {
+    "ko": "시부야역",
+    "ja": "渋谷駅",
+    "en": "Shibuya Stn"
+   },
+   "lat": 35.65808,
+   "lng": 139.7017647,
+   "map": "shibuya"
+  },
+  {
+   "id": "stn-harajuku",
+   "name": {
+    "ko": "하라주쿠역",
+    "ja": "原宿駅",
+    "en": "Harajuku Stn"
+   },
+   "lat": 35.6702145,
+   "lng": 139.7024266,
+   "map": "shibuya"
+  },
+  {
+   "id": "stn-meiji-jingumae",
+   "name": {
+    "ko": "메이지진구마에역",
+    "ja": "明治神宮前駅",
+    "en": "Meiji-jingumae Stn"
+   },
+   "lat": 35.6684209,
+   "lng": 139.705341,
+   "map": "shibuya"
+  },
+  {
+   "id": "stn-omotesando",
+   "name": {
+    "ko": "오모테산도역",
+    "ja": "表参道駅",
+    "en": "Omote-sando Stn"
+   },
+   "lat": 35.6652299,
+   "lng": 139.7123934,
+   "map": "shibuya"
+  },
+  {
+   "id": "stn-shinjuku",
+   "name": {
+    "ko": "신주쿠역",
+    "ja": "新宿駅",
+    "en": "Shinjuku Stn"
+   },
+   "lat": 35.6902618,
+   "lng": 139.7005142,
+   "map": "shinjuku"
+  },
+  {
+   "id": "stn-seibu-shinjuku",
+   "name": {
+    "ko": "세이부신주쿠역",
+    "ja": "西武新宿駅",
+    "en": "Seibu-Shinjuku Stn"
+   },
+   "lat": 35.6954016,
+   "lng": 139.7000249,
+   "map": "shinjuku"
+  },
+  {
+   "id": "stn-shinjuku-sanchome",
+   "name": {
+    "ko": "신주쿠산초메역",
+    "ja": "新宿三丁目駅",
+    "en": "Shinjuku-sanchome Stn"
+   },
+   "lat": 35.6907413,
+   "lng": 139.7047807,
+   "map": "shinjuku"
+  },
+  {
+   "id": "stn-shimokitazawa",
+   "name": {
+    "ko": "시모키타자와역",
+    "ja": "下北沢駅",
+    "en": "Shimo-kitazawa Stn"
+   },
+   "lat": 35.6611356,
+   "lng": 139.666822,
+   "map": "shimokitazawa"
+  },
+  {
+   "id": "stn-koenji",
+   "name": {
+    "ko": "코엔지역",
+    "ja": "高円寺駅",
+    "en": "Koenji Stn"
+   },
+   "lat": 35.7053348,
+   "lng": 139.649953,
+   "map": "koenji"
+  },
+  {
+   "id": "stn-shin-koenji",
+   "name": {
+    "ko": "신코엔지역",
+    "ja": "新高円寺駅",
+    "en": "Shin-koenji Stn"
+   },
+   "lat": 35.6978735,
+   "lng": 139.648688,
+   "exit_ko": "2번 출구로 나와 룩 상점가(ルック商店街)를 따라 북쪽으로 걸어요",
+   "exit_sources": [
+    "https://agr-urban.co.jp/blog/archives/2728",
+    "http://on-ko-ki-shin.com/access.html"
+   ],
+   "map": "koenji"
   }
  ],
  "excluded": [

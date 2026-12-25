@@ -5,9 +5,14 @@
  },
  "dates": null,
  "hotel": null,
+ "video": {
+  "title": "일본 거주 8년차가 추천하는 '남자의 도쿄 쇼핑코스'",
+  "channel": "멋lab [남자교양서]",
+  "url": "https://www.youtube.com/watch?v=99sREsTo4uM"
+ },
  "maps": {
   "shiba": {
-   "file": "maps/shiba.json",
+   "file": "maps/shiba.json?v=0878fd41",
    "bounds": {
     "x0": -1250,
     "x1": 650,
@@ -21,8 +26,148 @@
     "kz": 110952.69245551374,
     "note": "x = (lng - lng0) * kx, z = -(lat - lat0) * kz, meters"
    }
+  },
+  "shibuya": {
+   "file": "maps/shibuya.json?v=1552bc04",
+   "bounds": {
+    "x0": -952,
+    "x1": 952,
+    "z0": -1000,
+    "z1": 1000
+   },
+   "projection": {
+    "lat0": 35.6645,
+    "lng0": 139.705,
+    "kx": 90544.12342603884,
+    "kz": 110952.8020515607,
+    "note": "x = (lng - lng0) * kx, z = -(lat - lat0) * kz, meters"
+   }
+  },
+  "shinjuku": {
+   "file": "maps/shinjuku.json?v=82dc333b",
+   "bounds": {
+    "x0": -700,
+    "x1": 700,
+    "z0": -800,
+    "z1": 800
+   },
+   "projection": {
+    "lat0": 35.693,
+    "lng0": 139.701,
+    "kx": 90511.93434346876,
+    "kz": 110953.32834596498,
+    "note": "x = (lng - lng0) * kx, z = -(lat - lat0) * kz, meters"
+   }
+  },
+  "shimokitazawa": {
+   "file": "maps/shimokitazawa.json?v=d3f332a4",
+   "bounds": {
+    "x0": -500,
+    "x1": 500,
+    "z0": -500,
+    "z1": 500
+   },
+   "projection": {
+    "lat0": 35.6616,
+    "lng0": 139.6668,
+    "kx": 90547.39754769037,
+    "kz": 110952.74850893785,
+    "note": "x = (lng - lng0) * kx, z = -(lat - lat0) * kz, meters"
+   }
+  },
+  "koenji": {
+   "file": "maps/koenji.json?v=a014d911",
+   "bounds": {
+    "x0": -548,
+    "x1": 548,
+    "z0": -600,
+    "z1": 740
+   },
+   "projection": {
+    "lat0": 35.704,
+    "lng0": 139.6493,
+    "kx": 90499.5044821676,
+    "kz": 110953.53152545898,
+    "note": "x = (lng - lng0) * kx, z = -(lat - lat0) * kz, meters"
+   }
   }
  },
+ "areas": [
+  {
+   "id": "tokyo-tower",
+   "label": "도쿄타워",
+   "map": "shiba",
+   "day": 1
+  },
+  {
+   "id": "shibuya",
+   "label": "시부야",
+   "map": "shibuya",
+   "title": "시부야·하라주쿠·오모테산도",
+   "places": [
+    "beams-shibuya",
+    "pilgrim-surf-supply",
+    "blue-bottle-shibuya",
+    "miyashita-park",
+    "journal-standard-omotesando",
+    "ragtag-harajuku",
+    "omotesando-hills",
+    "ralph-lauren-omotesando",
+    "rrl-omotesando",
+    "real-mccoys-tokyo"
+   ],
+   "stations": [
+    "stn-shibuya",
+    "stn-harajuku",
+    "stn-meiji-jingumae",
+    "stn-omotesando"
+   ]
+  },
+  {
+   "id": "shinjuku",
+   "label": "신주쿠",
+   "map": "shinjuku",
+   "title": "신주쿠",
+   "places": [
+    "junky-special",
+    "beams-shinjuku"
+   ],
+   "stations": [
+    "stn-shinjuku",
+    "stn-seibu-shinjuku",
+    "stn-shinjuku-sanchome"
+   ]
+  },
+  {
+   "id": "shimokitazawa",
+   "label": "시모키타자와",
+   "map": "shimokitazawa",
+   "title": "시모키타자와",
+   "places": [
+    "big-time-shimokitazawa",
+    "flamingo-shimokitazawa"
+   ],
+   "stations": [
+    "stn-shimokitazawa"
+   ]
+  },
+  {
+   "id": "koenji",
+   "label": "코엔지",
+   "map": "koenji",
+   "title": "코엔지",
+   "places": [
+    "big-time-koenji",
+    "militaria-koenji",
+    "safari-2-koenji",
+    "tensuke-koenji"
+   ],
+   "stations": [
+    "stn-koenji",
+    "stn-shin-koenji"
+   ]
+  }
+ ],
  "days": [
   {
    "day": 1,
@@ -47,6 +192,476 @@
    "file": null
   }
  ],
- "intro": "media/intro.mp4",
- "version": "mxxmdb80"
+ "rides": [
+  {
+   "from": "stn-shibuya",
+   "to": "stn-shinjuku",
+   "line_ko": "JR 야마노테선",
+   "min": 7,
+   "changes": 0,
+   "note_ko": "사이쿄선을 타면 6분이에요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2248/st-2334",
+    "https://transit.yahoo.co.jp/search/result/%E6%B8%8B%E8%B0%B7-%E6%96%B0%E5%AE%BF"
+   ]
+  },
+  {
+   "from": "stn-shibuya",
+   "to": "stn-shinjuku-sanchome",
+   "line_ko": "지하철 후쿠토신선",
+   "min": 7,
+   "changes": 0,
+   "sources": [
+    "https://www.navitime.co.jp/transfer/searchlist?orvStationCode=00018469&dnvStationCode=00004256&defaultCondition=0"
+   ]
+  },
+  {
+   "from": "stn-meiji-jingumae",
+   "to": "stn-shinjuku-sanchome",
+   "line_ko": "지하철 후쿠토신선",
+   "min": 4,
+   "changes": 0,
+   "sources": [
+    "https://ekitan.com/transit/route/sf-3168/st-2336"
+   ]
+  },
+  {
+   "from": "stn-shibuya",
+   "to": "stn-shimokitazawa",
+   "line_ko": "게이오 이노카시라선",
+   "min": 7,
+   "changes": 0,
+   "note_ko": "급행을 타면 3~4분이에요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2248/st-2265"
+   ]
+  },
+  {
+   "from": "stn-meiji-jingumae",
+   "to": "stn-shimokitazawa",
+   "line_ko": "지하철 지요다선, 오다큐선",
+   "min": 9,
+   "changes": 1,
+   "note_ko": "요요기우에하라역에서 갈아타요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-3168/st-2265"
+   ]
+  },
+  {
+   "from": "stn-shibuya",
+   "to": "stn-koenji",
+   "line_ko": "JR 야마노테선, JR 주오선",
+   "min": 20,
+   "changes": 1,
+   "note_ko": "신주쿠역에서 갈아타요. 주말과 공휴일에는 주오선 쾌속이 코엔지에 서지 않으니 각역정차(노란 줄)를 타요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2248/st-2087",
+    "https://trafficnews.jp/post/120416"
+   ]
+  },
+  {
+   "from": "stn-shinjuku",
+   "to": "stn-shimokitazawa",
+   "line_ko": "오다큐선",
+   "min": 7,
+   "changes": 0,
+   "note_ko": "급행 기준이에요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2334/st-2265"
+   ]
+  },
+  {
+   "from": "stn-shinjuku",
+   "to": "stn-koenji",
+   "line_ko": "JR 주오·소부선 각역정차",
+   "min": 9,
+   "changes": 0,
+   "note_ko": "평일에는 주오선 쾌속으로 6~7분이에요. 주말과 공휴일에는 쾌속이 코엔지에 서지 않아요.",
+   "sources": [
+    "https://ekitan.com/transit/fare/sf-2334/st-2087",
+    "https://www.chuosen.jp/time/shinjuku/"
+   ]
+  },
+  {
+   "from": "stn-shimokitazawa",
+   "to": "stn-koenji",
+   "line_ko": "오다큐선, JR 주오·소부선",
+   "min": 24,
+   "changes": 1,
+   "note_ko": "신주쿠역에서 갈아타요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2265/st-2087"
+   ]
+  }
+ ],
+ "ways": {
+  "beams-shibuya>pilgrim-surf-supply": [
+   32,
+   32
+  ],
+  "beams-shibuya>blue-bottle-shibuya": [
+   76,
+   76
+  ],
+  "beams-shibuya>miyashita-park": [
+   376,
+   375
+  ],
+  "beams-shibuya>journal-standard-omotesando": [
+   701,
+   818
+  ],
+  "beams-shibuya>ragtag-harajuku": [
+   765,
+   839
+  ],
+  "beams-shibuya>omotesando-hills": [
+   1197,
+   1322
+  ],
+  "beams-shibuya>ralph-lauren-omotesando": [
+   1163,
+   1222
+  ],
+  "beams-shibuya>rrl-omotesando": [
+   1159,
+   1588
+  ],
+  "beams-shibuya>real-mccoys-tokyo": [
+   651,
+   697
+  ],
+  "beams-shibuya>stn-shibuya": [
+   786
+  ],
+  "beams-shibuya>stn-harajuku": [
+   913
+  ],
+  "beams-shibuya>stn-meiji-jingumae": [
+   937
+  ],
+  "beams-shibuya>stn-omotesando": [
+   1583
+  ],
+  "blue-bottle-shibuya>pilgrim-surf-supply": [
+   82,
+   82
+  ],
+  "miyashita-park>pilgrim-surf-supply": [
+   360,
+   359
+  ],
+  "journal-standard-omotesando>pilgrim-surf-supply": [
+   708,
+   824
+  ],
+  "pilgrim-surf-supply>ragtag-harajuku": [
+   771,
+   845
+  ],
+  "omotesando-hills>pilgrim-surf-supply": [
+   1203,
+   1328
+  ],
+  "pilgrim-surf-supply>ralph-lauren-omotesando": [
+   1170,
+   1228
+  ],
+  "pilgrim-surf-supply>rrl-omotesando": [
+   1165,
+   1594
+  ],
+  "pilgrim-surf-supply>real-mccoys-tokyo": [
+   658,
+   704
+  ],
+  "pilgrim-surf-supply>stn-shibuya": [
+   771
+  ],
+  "pilgrim-surf-supply>stn-harajuku": [
+   919
+  ],
+  "pilgrim-surf-supply>stn-meiji-jingumae": [
+   944
+  ],
+  "pilgrim-surf-supply>stn-omotesando": [
+   1582
+  ],
+  "blue-bottle-shibuya>miyashita-park": [
+   426,
+   425
+  ],
+  "blue-bottle-shibuya>journal-standard-omotesando": [
+   727,
+   844
+  ],
+  "blue-bottle-shibuya>ragtag-harajuku": [
+   791,
+   865
+  ],
+  "blue-bottle-shibuya>omotesando-hills": [
+   1223,
+   1348
+  ],
+  "blue-bottle-shibuya>ralph-lauren-omotesando": [
+   1189,
+   1248
+  ],
+  "blue-bottle-shibuya>rrl-omotesando": [
+   1185,
+   1614
+  ],
+  "blue-bottle-shibuya>real-mccoys-tokyo": [
+   677,
+   723
+  ],
+  "blue-bottle-shibuya>stn-shibuya": [
+   826
+  ],
+  "blue-bottle-shibuya>stn-harajuku": [
+   914
+  ],
+  "blue-bottle-shibuya>stn-meiji-jingumae": [
+   963
+  ],
+  "blue-bottle-shibuya>stn-omotesando": [
+   1609
+  ],
+  "journal-standard-omotesando>miyashita-park": [
+   562,
+   626
+  ],
+  "miyashita-park>ragtag-harajuku": [
+   626,
+   647
+  ],
+  "miyashita-park>omotesando-hills": [
+   1058,
+   1202
+  ],
+  "miyashita-park>ralph-lauren-omotesando": [
+   1025,
+   1102
+  ],
+  "miyashita-park>rrl-omotesando": [
+   1024,
+   1469
+  ],
+  "miyashita-park>real-mccoys-tokyo": [
+   565,
+   578
+  ],
+  "miyashita-park>stn-shibuya": [
+   501
+  ],
+  "miyashita-park>stn-harajuku": [
+   1050
+  ],
+  "miyashita-park>stn-meiji-jingumae": [
+   851
+  ],
+  "miyashita-park>stn-omotesando": [
+   1241
+  ],
+  "journal-standard-omotesando>ragtag-harajuku": [
+   103,
+   246
+  ],
+  "journal-standard-omotesando>omotesando-hills": [
+   535,
+   988
+  ],
+  "journal-standard-omotesando>ralph-lauren-omotesando": [
+   503,
+   888
+  ],
+  "journal-standard-omotesando>rrl-omotesando": [
+   502,
+   1255
+  ],
+  "journal-standard-omotesando>real-mccoys-tokyo": [
+   354,
+   639
+  ],
+  "journal-standard-omotesando>stn-shibuya": [
+   1001
+  ],
+  "journal-standard-omotesando>stn-harajuku": [
+   822
+  ],
+  "journal-standard-omotesando>stn-meiji-jingumae": [
+   455
+  ],
+  "journal-standard-omotesando>stn-omotesando": [
+   921
+  ],
+  "omotesando-hills>ragtag-harajuku": [
+   469,
+   781
+  ],
+  "ragtag-harajuku>ralph-lauren-omotesando": [
+   437,
+   681
+  ],
+  "ragtag-harajuku>rrl-omotesando": [
+   437,
+   1048
+  ],
+  "ragtag-harajuku>real-mccoys-tokyo": [
+   418,
+   660
+  ],
+  "ragtag-harajuku>stn-shibuya": [
+   1064
+  ],
+  "ragtag-harajuku>stn-harajuku": [
+   757
+  ],
+  "ragtag-harajuku>stn-meiji-jingumae": [
+   390
+  ],
+  "ragtag-harajuku>stn-omotesando": [
+   855
+  ],
+  "omotesando-hills>ralph-lauren-omotesando": [
+   175,
+   198
+  ],
+  "omotesando-hills>rrl-omotesando": [
+   224,
+   697
+  ],
+  "omotesando-hills>real-mccoys-tokyo": [
+   682,
+   695
+  ],
+  "omotesando-hills>stn-shibuya": [
+   1476
+  ],
+  "omotesando-hills>stn-harajuku": [
+   672
+  ],
+  "omotesando-hills>stn-meiji-jingumae": [
+   339
+  ],
+  "omotesando-hills>stn-omotesando": [
+   440
+  ],
+  "ralph-lauren-omotesando>rrl-omotesando": [
+   125,
+   539
+  ],
+  "ralph-lauren-omotesando>real-mccoys-tokyo": [
+   588,
+   595
+  ],
+  "ralph-lauren-omotesando>stn-shibuya": [
+   1450
+  ],
+  "ralph-lauren-omotesando>stn-harajuku": [
+   573
+  ],
+  "ralph-lauren-omotesando>stn-meiji-jingumae": [
+   241
+  ],
+  "ralph-lauren-omotesando>stn-omotesando": [
+   591
+  ],
+  "real-mccoys-tokyo>rrl-omotesando": [
+   564,
+   961
+  ],
+  "rrl-omotesando>stn-shibuya": [
+   1449
+  ],
+  "rrl-omotesando>stn-harajuku": [
+   550
+  ],
+  "rrl-omotesando>stn-meiji-jingumae": [
+   217
+  ],
+  "rrl-omotesando>stn-omotesando": [
+   640
+  ],
+  "real-mccoys-tokyo>stn-shibuya": [
+   1005
+  ],
+  "real-mccoys-tokyo>stn-harajuku": [
+   672
+  ],
+  "real-mccoys-tokyo>stn-meiji-jingumae": [
+   342
+  ],
+  "real-mccoys-tokyo>stn-omotesando": [
+   1068
+  ],
+  "junky-special>stn-shinjuku": [
+   951
+  ],
+  "junky-special>stn-seibu-shinjuku": [
+   274
+  ],
+  "junky-special>stn-shinjuku-sanchome": [
+   1064
+  ],
+  "big-time-shimokitazawa>flamingo-shimokitazawa": [
+   99,
+   99
+  ],
+  "big-time-shimokitazawa>stn-shimokitazawa": [
+   292
+  ],
+  "flamingo-shimokitazawa>stn-shimokitazawa": [
+   200
+  ],
+  "big-time-koenji>militaria-koenji": [
+   139,
+   211
+  ],
+  "big-time-koenji>safari-2-koenji": [
+   167,
+   246
+  ],
+  "big-time-koenji>tensuke-koenji": [
+   243,
+   356
+  ],
+  "big-time-koenji>stn-koenji": [
+   174
+  ],
+  "big-time-koenji>stn-shin-koenji": [
+   814
+  ],
+  "militaria-koenji>safari-2-koenji": [
+   42,
+   42
+  ],
+  "militaria-koenji>tensuke-koenji": [
+   319,
+   490
+  ],
+  "militaria-koenji>stn-koenji": [
+   301
+  ],
+  "militaria-koenji>stn-shin-koenji": [
+   766
+  ],
+  "safari-2-koenji>tensuke-koenji": [
+   288,
+   475
+  ],
+  "safari-2-koenji>stn-koenji": [
+   328
+  ],
+  "safari-2-koenji>stn-shin-koenji": [
+   801
+  ],
+  "stn-koenji>tensuke-koenji": [
+   171
+  ],
+  "stn-shin-koenji>tensuke-koenji": [
+   1038
+  ]
+ },
+ "version": "my3gdupi"
 }

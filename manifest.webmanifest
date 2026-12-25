@@ -1,7 +1,7 @@
 {
-  "name": "도쿄 브릭 플래너",
+  "name": "도쿄 플래너",
   "short_name": "도쿄 플래너",
-  "description": "도쿄 거리를 브릭 디오라마로 그린 여행 플래너",
+  "description": "도쿄 거리를 입체 지도로 보는 여행 플래너",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",
