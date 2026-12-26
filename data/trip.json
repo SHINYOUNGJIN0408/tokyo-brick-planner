@@ -97,7 +97,24 @@
    "id": "tokyo-tower",
    "label": "도쿄타워",
    "map": "shiba",
-   "day": 1
+   "title": "도쿄타워 주변",
+   "places": [
+    "tokyo-tower",
+    "zojoji",
+    "shiba-park",
+    "atago-shrine",
+    "teamlab-borderless",
+    "azabudai-sky-room",
+    "arabica-azabudai",
+    "sarashina-horii",
+    "naniwaya"
+   ],
+   "stations": [
+    "stn-kamiyacho",
+    "stn-azabu-juban",
+    "stn-akabanebashi",
+    "stn-onarimon"
+   ]
   },
   {
    "id": "shibuya",
@@ -171,13 +188,7 @@
  "days": [
   {
    "day": 1,
-   "file": "days/day1.json",
-   "title": {
-    "ko": "도쿄타워 주변",
-    "en": "Around Tokyo Tower"
-   },
-   "date": null,
-   "map": "shiba"
+   "file": null
   },
   {
    "day": 2,
@@ -292,9 +303,440 @@
    "sources": [
     "https://ekitan.com/transit/route/sf-2265/st-2087"
    ]
+  },
+  {
+   "from": "stn-shibuya",
+   "to": "stn-kamiyacho",
+   "line_ko": "JR 야마노테선, 지하철 히비야선",
+   "min": 17,
+   "changes": 1,
+   "note_ko": "에비스역에서 갈아타요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2248/st-1894"
+   ]
+  },
+  {
+   "from": "stn-shibuya",
+   "to": "stn-azabu-juban",
+   "line_ko": "지하철 한조몬선, 도에이 오에도선",
+   "min": 12,
+   "changes": 1,
+   "note_ko": "아오야마잇초메역에서 갈아타요. 긴자선을 타도 돼요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2248/st-8919"
+   ]
+  },
+  {
+   "from": "stn-shibuya",
+   "to": "stn-akabanebashi",
+   "line_ko": "지하철 한조몬선, 도에이 오에도선",
+   "min": 14,
+   "changes": 1,
+   "note_ko": "아오야마잇초메역에서 갈아타요. 긴자선을 타도 돼요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2248/st-8937"
+   ]
+  },
+  {
+   "from": "stn-meiji-jingumae",
+   "to": "stn-kamiyacho",
+   "line_ko": "지하철 지요다선, 지하철 히비야선",
+   "min": 15,
+   "changes": 1,
+   "note_ko": "가스미가세키역에서 갈아타요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-3168/st-1894"
+   ]
+  },
+  {
+   "from": "stn-meiji-jingumae",
+   "to": "stn-azabu-juban",
+   "line_ko": "지하철 지요다선, 지하철 한조몬선, 도에이 오에도선",
+   "min": 16,
+   "changes": 2,
+   "note_ko": "오모테산도역과 아오야마잇초메역에서 갈아타요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-3168/st-8919"
+   ]
+  },
+  {
+   "from": "stn-shinjuku",
+   "to": "stn-kamiyacho",
+   "line_ko": "지하철 마루노우치선, 지하철 히비야선",
+   "min": 21,
+   "changes": 1,
+   "note_ko": "가스미가세키역에서 갈아타요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2334/st-1894"
+   ]
+  },
+  {
+   "from": "stn-shinjuku",
+   "to": "stn-azabu-juban",
+   "line_ko": "도에이 오에도선",
+   "min": 11,
+   "changes": 0,
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2334/st-8919"
+   ]
+  },
+  {
+   "from": "stn-shinjuku",
+   "to": "stn-akabanebashi",
+   "line_ko": "도에이 오에도선",
+   "min": 13,
+   "changes": 0,
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2334/st-8937"
+   ]
+  },
+  {
+   "from": "stn-shimokitazawa",
+   "to": "stn-kamiyacho",
+   "line_ko": "오다큐선, 지하철 지요다선, 지하철 히비야선",
+   "min": 24,
+   "changes": 2,
+   "note_ko": "요요기우에하라역과 가스미가세키역에서 갈아타요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2265/st-1894"
+   ]
+  },
+  {
+   "from": "stn-shimokitazawa",
+   "to": "stn-azabu-juban",
+   "line_ko": "게이오 이노카시라선, 지하철 긴자선, 도에이 오에도선",
+   "min": 27,
+   "changes": 2,
+   "note_ko": "시부야역과 아오야마잇초메역에서 갈아타요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2265/st-8919"
+   ]
+  },
+  {
+   "from": "stn-shimokitazawa",
+   "to": "stn-akabanebashi",
+   "line_ko": "게이오 이노카시라선, 지하철 긴자선, 도에이 오에도선",
+   "min": 29,
+   "changes": 2,
+   "note_ko": "시부야역과 아오야마잇초메역에서 갈아타요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2265/st-8937"
+   ]
+  },
+  {
+   "from": "stn-koenji",
+   "to": "stn-kamiyacho",
+   "line_ko": "JR 주오·소부선 각역정차, JR 야마노테선, 지하철 히비야선",
+   "min": 40,
+   "changes": 2,
+   "note_ko": "신주쿠역과 에비스역에서 갈아타요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2087/st-1894"
+   ]
+  },
+  {
+   "from": "stn-koenji",
+   "to": "stn-azabu-juban",
+   "line_ko": "JR 주오·소부선 각역정차, 지하철 난보쿠선",
+   "min": 33,
+   "changes": 1,
+   "note_ko": "요쓰야역에서 갈아타요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2087/st-8919"
+   ]
+  },
+  {
+   "from": "stn-koenji",
+   "to": "stn-akabanebashi",
+   "line_ko": "JR 주오·소부선 각역정차, 도에이 오에도선",
+   "min": 35,
+   "changes": 1,
+   "note_ko": "신주쿠역에서 갈아타요.",
+   "sources": [
+    "https://ekitan.com/transit/route/sf-2087/st-8937"
+   ]
   }
  ],
  "ways": {
+  "tokyo-tower>zojoji": [
+   415,
+   438
+  ],
+  "shiba-park>tokyo-tower": [
+   490,
+   503
+  ],
+  "atago-shrine>tokyo-tower": [
+   1125,
+   1056
+  ],
+  "teamlab-borderless>tokyo-tower": [
+   548,
+   575
+  ],
+  "azabudai-sky-room>tokyo-tower": [
+   634,
+   645
+  ],
+  "arabica-azabudai>tokyo-tower": [
+   601,
+   606
+  ],
+  "sarashina-horii>tokyo-tower": [
+   1365,
+   1380
+  ],
+  "naniwaya>tokyo-tower": [
+   1212,
+   1229
+  ],
+  "stn-toranomon-hills>tokyo-tower": [
+   1250
+  ],
+  "stn-kamiyacho>tokyo-tower": [
+   673
+  ],
+  "stn-azabu-juban>tokyo-tower": [
+   1073
+  ],
+  "stn-akabanebashi>tokyo-tower": [
+   543
+  ],
+  "stn-onarimon>tokyo-tower": [
+   724
+  ],
+  "shiba-park>zojoji": [
+   167,
+   167
+  ],
+  "atago-shrine>zojoji": [
+   1226,
+   1162
+  ],
+  "teamlab-borderless>zojoji": [
+   897,
+   936
+  ],
+  "azabudai-sky-room>zojoji": [
+   984,
+   1006
+  ],
+  "arabica-azabudai>zojoji": [
+   950,
+   967
+  ],
+  "sarashina-horii>zojoji": [
+   1604,
+   1608
+  ],
+  "naniwaya>zojoji": [
+   1371,
+   1372
+  ],
+  "stn-toranomon-hills>zojoji": [
+   1505
+  ],
+  "stn-kamiyacho>zojoji": [
+   993
+  ],
+  "stn-azabu-juban>zojoji": [
+   1223
+  ],
+  "stn-akabanebashi>zojoji": [
+   568
+  ],
+  "stn-onarimon>zojoji": [
+   623
+  ],
+  "atago-shrine>shiba-park": [
+   1352,
+   1290
+  ],
+  "shiba-park>teamlab-borderless": [
+   1023,
+   1064
+  ],
+  "azabudai-sky-room>shiba-park": [
+   1073,
+   1090
+  ],
+  "arabica-azabudai>shiba-park": [
+   1040,
+   1057
+  ],
+  "sarashina-horii>shiba-park": [
+   1579,
+   1655
+  ],
+  "naniwaya>shiba-park": [
+   1340,
+   1418
+  ],
+  "shiba-park>stn-toranomon-hills": [
+   1632
+  ],
+  "shiba-park>stn-kamiyacho": [
+   1119
+  ],
+  "shiba-park>stn-azabu-juban": [
+   1193
+  ],
+  "shiba-park>stn-akabanebashi": [
+   525
+  ],
+  "shiba-park>stn-onarimon": [
+   741
+  ],
+  "atago-shrine>teamlab-borderless": [
+   721,
+   784
+  ],
+  "atago-shrine>azabudai-sky-room": [
+   1077,
+   1141
+  ],
+  "arabica-azabudai>atago-shrine": [
+   1093,
+   1263
+  ],
+  "atago-shrine>sarashina-horii": [
+   2096,
+   2186
+  ],
+  "atago-shrine>naniwaya": [
+   1943,
+   2035
+  ],
+  "atago-shrine>stn-toranomon-hills": [
+   377
+  ],
+  "atago-shrine>stn-kamiyacho": [
+   504
+  ],
+  "atago-shrine>stn-azabu-juban": [
+   1804
+  ],
+  "atago-shrine>stn-akabanebashi": [
+   1516
+  ],
+  "atago-shrine>stn-onarimon": [
+   645
+  ],
+  "azabudai-sky-room>teamlab-borderless": [
+   345,
+   345
+  ],
+  "arabica-azabudai>teamlab-borderless": [
+   365,
+   562
+  ],
+  "sarashina-horii>teamlab-borderless": [
+   1437,
+   1484
+  ],
+  "naniwaya>teamlab-borderless": [
+   1284,
+   1333
+  ],
+  "stn-toranomon-hills>teamlab-borderless": [
+   790
+  ],
+  "stn-kamiyacho>teamlab-borderless": [
+   209
+  ],
+  "stn-azabu-juban>teamlab-borderless": [
+   1145
+  ],
+  "stn-akabanebashi>teamlab-borderless": [
+   887
+  ],
+  "stn-onarimon>teamlab-borderless": [
+   876
+  ],
+  "arabica-azabudai>azabudai-sky-room": [
+   145,
+   153
+  ],
+  "azabudai-sky-room>sarashina-horii": [
+   1060,
+   1068
+  ],
+  "azabudai-sky-room>naniwaya": [
+   907,
+   917
+  ],
+  "azabudai-sky-room>stn-toranomon-hills": [
+   1162
+  ],
+  "azabudai-sky-room>stn-kamiyacho": [
+   565
+  ],
+  "azabudai-sky-room>stn-azabu-juban": [
+   767
+  ],
+  "azabudai-sky-room>stn-akabanebashi": [
+   876
+  ],
+  "azabudai-sky-room>stn-onarimon": [
+   1232
+  ],
+  "arabica-azabudai>sarashina-horii": [
+   1039,
+   1047
+  ],
+  "arabica-azabudai>naniwaya": [
+   886,
+   895
+  ],
+  "arabica-azabudai>stn-toranomon-hills": [
+   1178
+  ],
+  "arabica-azabudai>stn-kamiyacho": [
+   583
+  ],
+  "arabica-azabudai>stn-azabu-juban": [
+   747
+  ],
+  "arabica-azabudai>stn-akabanebashi": [
+   843
+  ],
+  "arabica-azabudai>stn-onarimon": [
+   1246
+  ],
+  "naniwaya>sarashina-horii": [
+   276,
+   276
+  ],
+  "sarashina-horii>stn-toranomon-hills": [
+   2181
+  ],
+  "sarashina-horii>stn-kamiyacho": [
+   1586
+  ],
+  "sarashina-horii>stn-azabu-juban": [
+   431
+  ],
+  "sarashina-horii>stn-akabanebashi": [
+   1075
+  ],
+  "sarashina-horii>stn-onarimon": [
+   2111
+  ],
+  "naniwaya>stn-toranomon-hills": [
+   2028
+  ],
+  "naniwaya>stn-kamiyacho": [
+   1433
+  ],
+  "naniwaya>stn-azabu-juban": [
+   155
+  ],
+  "naniwaya>stn-akabanebashi": [
+   836
+  ],
+  "naniwaya>stn-onarimon": [
+   1919
+  ],
   "beams-shibuya>pilgrim-surf-supply": [
    32,
    32
@@ -663,5 +1105,5 @@
    1038
   ]
  },
- "version": "my3gdupi"
+ "version": "my3yyyf0"
 }

@@ -12,13 +12,13 @@
    "lng": 139.74544,
    "hours": [
     {
-     "part": "Main Deck (150m)",
+     "part": "메인 덱(150m)",
      "open": "09:00",
      "close": "23:00",
      "last_entry": "22:30"
     },
     {
-     "part": "Top Deck Tour (250m)",
+     "part": "톱 덱 투어(250m)",
      "open": "09:00",
      "close": "22:45",
      "last_entry": "22:15"
@@ -38,7 +38,6 @@
     "tokyo_diamond_tour": 7000
    },
    "stay_min": 90,
-   "rating": null,
    "nearest_stations": [
     {
      "name": "Akabanebashi (Toei Oedo)",
@@ -68,11 +67,33 @@
     "https://www.gotokyo.org/en/spot/4/",
     "https://www.japan.travel/en/destinations/kanto/tokyo/tokyo-tower-and-around"
    ],
-   "verify": true,
-   "verify_reason": "Main Deck closing/last entry differ by source (22:30 vs 23:00/23:30).",
+   "verify": false,
    "coords_source": "OSM relation 4247312",
-   "verify_reason_ko": "메인 덱 마감·마지막 입장 시간이 출처마다 다릅니다(22:30 / 23:00 / 23:30).",
    "maps_query": "東京タワー",
+   "reason_ko": "333m 전망 탑이에요. 150m 메인 덱과 250m 톱 덱에서 도쿄를 내려다봐요.",
+   "hours_sources": [
+    "https://www.tokyotower.co.jp/fee/"
+   ],
+   "exits": [
+    {
+     "station": "stn-akabanebashi",
+     "name": "아카바네바시구치(赤羽橋口)",
+     "min": 5,
+     "source": "https://www.tokyotower.co.jp/access/"
+    },
+    {
+     "station": "stn-onarimon",
+     "name": "A1 출구",
+     "min": 6,
+     "source": "https://www.tokyotower.co.jp/access/"
+    },
+    {
+     "station": "stn-kamiyacho",
+     "name": "1번 출구",
+     "min": 7,
+     "source": "https://www.tokyotower.co.jp/access/"
+    }
+   ],
    "media": {
     "image": "media/places/tokyo-tower.webp?v=18a1c87e",
     "thumb": "media/places/tokyo-tower-sm.webp?v=e9590f82",
@@ -96,15 +117,30 @@
    "lng": 139.7482124,
    "hours": [
     {
-     "part": "Grounds / main hall",
+     "part": "경내·본당",
      "open": "09:00",
      "close": "17:00"
     },
     {
-     "part": "Treasure gallery & Tokugawa Mausoleum (paid)",
+     "part": "보물전",
+     "days": [
+      "mon",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "open": "11:00",
+     "close": "15:00"
+    },
+    {
+     "part": "보물전",
+     "days": [
+      "sat",
+      "sun",
+      "holiday"
+     ],
      "open": "10:00",
-     "close": "16:00",
-     "last_entry": "15:45"
+     "close": "16:00"
     }
    ],
    "closed_days": [
@@ -117,7 +153,6 @@
     "main_hall": 0
    },
    "stay_min": 45,
-   "rating": null,
    "notes": "Main gate Sangedatsumon under restoration Apr 2025 - Nov 2032 (main temple access unaffected). Onarimon Stn 3 min, Hamamatsucho ~10 min walk.",
    "official_url": "https://www.zojoji.or.jp/",
    "sources": [
@@ -128,9 +163,23 @@
    "verify": true,
    "verify_reason": "LiveJapan lists Tuesday closed (likely treasury/mausoleum); others list no closed day.",
    "coords_source": "OSM way 744348814",
-   "notes_ko": "정문 산게다츠몬은 2025년 4월~2032년 11월 복원 공사 중(본당 출입은 가능). 오나리몬역 3분, 하마마쓰초역 약 10분.",
-   "verify_reason_ko": "LiveJapan은 화요일 휴관(보물전·영묘로 추정)이라 하고, 다른 출처는 휴관일이 없다고 합니다.",
+   "notes_ko": "정문 산게다츠몬은 2025년 4월~2032년 11월 복원 공사 중(본당 출입은 가능).",
+   "verify_reason_ko": "보물전 시간은 출처마다 조금 다릅니다. 도쿠가와 묘소를 여는 시간은 찾지 못했습니다.",
    "maps_query": "増上寺 東京都港区芝公園4-7-35",
+   "reason_ko": "도쿠가와 쇼군 여섯 명의 묘가 있는 절이에요. 도쿄타워가 함께 보여요.",
+   "hours_sources": [
+    "https://www.gotokyo.org/jp/spot/47/index.html",
+    "https://ekitan.com/local-info/leisure/spot/spid-a96910accf66c18fa8798d6b9978c8f9"
+   ],
+   "exits": [
+    {
+     "station": "stn-onarimon",
+     "name": "A1 출구",
+     "min": 3,
+     "source": "https://ekitan.com/local-info/leisure/spot/spid-a96910accf66c18fa8798d6b9978c8f9"
+    }
+   ],
+   "closed_ko": "경내는 매일 열어요. 보물전은 화요일에 쉬어요(공휴일이면 열어요).",
    "media": {
     "image": "media/places/zojoji.webp?v=fe5477ae",
     "thumb": "media/places/zojoji-sm.webp?v=640ae549",
@@ -154,7 +203,7 @@
    "lng": 139.748155,
    "hours": [
     {
-     "part": "Park",
+     "part": "공원",
      "open": "00:00",
      "close": "24:00"
     }
@@ -167,9 +216,7 @@
     "entry": 0
    },
    "stay_min": 30,
-   "rating": null,
    "notes": "Open lawn sightlines to Tokyo Tower; Zojoji + Tower in one frame. Kawazu cherry (early spring), autumn leaves, night illumination.",
-   "official_url": null,
    "sources": [
     "https://trulytokyo.com/shiba-koen-park/",
     "https://www.japan-guide.com/blog/andrew/190418.html",
@@ -177,7 +224,12 @@
    ],
    "verify": false,
    "coords_source": "OSM relation 6152722 (Prince Shiba Park lawn, south of Tower)",
-   "notes_ko": "잔디밭 너머로 도쿄타워가 트여 보이는 곳. 조조지와 타워를 한 화면에 담을 수 있습니다. 이른 봄 가와즈 벚꽃, 가을 단풍, 밤 조명.",
+   "notes_ko": "이른 봄 가와즈 벚꽃, 가을 단풍, 밤 조명. 지도 버튼은 타워가 보이는 잔디밭으로 안내해요.",
+   "reason_ko": "잔디밭 너머로 도쿄타워가 트여 보이는 곳이에요. 조조지와 타워를 한 화면에 담을 수 있어요.",
+   "hours_sources": [
+    "https://ekitan.com/local-info/leisure/spot/spid-2b708cc6f579ad42ce95df44ed2bfb5d"
+   ],
+   "maps_query": "35.6559025,139.748155",
    "media": {
     "image": "media/places/shiba-park.webp?v=e388956e",
     "thumb": "media/places/shiba-park-sm.webp?v=aa019067",
@@ -201,12 +253,12 @@
    "lng": 139.7486937,
    "hours": [
     {
-     "part": "Shrine office",
+     "part": "신사 사무소",
      "open": "09:00",
-     "close": "17:00"
+     "close": "16:00"
     },
     {
-     "part": "Grounds (prayer)",
+     "part": "경내",
      "open": "00:00",
      "close": "24:00"
     }
@@ -219,7 +271,6 @@
     "entry": 0
    },
    "stay_min": 30,
-   "rating": null,
    "notes": "86 steep 'Stone Steps to Success'; gentler steps and an elevator (east side of Atago Tunnel). Kamiyacho Exit 3 / Toranomon Hills Stn ~5 min walk.",
    "official_url": "https://www.atago-jinja.com/",
    "sources": [
@@ -230,9 +281,21 @@
    "verify": true,
    "verify_reason": "Office hours 16:00 vs 17:00 by source; New Year hours differ.",
    "coords_source": "OSM/Nominatim",
-   "notes_ko": "가파른 86계단 \"출세의 돌계단\". 완만한 계단과 엘리베이터도 있습니다(아타고 터널 동쪽). 가미야초역 3번 출구·도라노몬힐즈역에서 약 5분.",
+   "notes_ko": "완만한 계단과 엘리베이터도 있습니다(아타고 터널 동쪽). 도라노몬힐즈역에서도 약 5분.",
    "verify_reason_ko": "사무소 운영 시간이 출처마다 다릅니다(16:00 / 17:00). 새해에는 시간이 바뀝니다.",
    "maps_query": "愛宕神社 東京都港区愛宕1-5-3",
+   "reason_ko": "가파른 86계단 '출세의 돌계단'으로 유명한 신사예요.",
+   "hours_sources": [
+    "https://www.gotokyo.org/jp/spot/465/index.html"
+   ],
+   "exits": [
+    {
+     "station": "stn-kamiyacho",
+     "name": "3번 출구",
+     "min": 5,
+     "source": "https://www.gotokyo.org/jp/spot/465/index.html"
+    }
+   ],
    "media": {
     "image": "media/places/atago-shrine.webp?v=486ab3b1",
     "thumb": "media/places/atago-shrine-sm.webp?v=6759e0e7",
@@ -256,15 +319,20 @@
    "lng": 139.7434178,
    "hours": [
     {
-     "part": "Museum",
-     "open": "10:00",
+     "part": "전시",
+     "open": "08:30",
      "close": "21:00",
      "last_entry": "20:00"
     }
    ],
    "closed_days": [
-    "1st_tue",
-    "3rd_tue"
+    "jan_13",
+    "jan_19",
+    "feb_2",
+    "feb_17",
+    "feb_18",
+    "mar_16",
+    "mar_23"
    ],
    "reservation": {
     "required": true,
@@ -277,7 +345,6 @@
     "age4_12": 1500
    },
    "stay_min": 150,
-   "rating": null,
    "official_url": "https://www.teamlab.art/e/borderless-azabudai/",
    "sources": [
     "https://www.gotokyo.org/en/spot/1693/",
@@ -286,10 +353,23 @@
     "https://www.teamlab.art/en/faq/tokyo/"
    ],
    "verify": true,
-   "verify_reason": "Closed days 'irregular' (GoTokyo) vs 1st/3rd Tue (Tokyo Artbeat); price varies by date.",
+   "verify_reason": "Hours and closed days as on the official page on 2026-12-26 (January to March 2027); they change with the season. Prices vary by date.",
    "coords_source": "OSM/Nominatim",
-   "verify_reason_ko": "휴관일이 \"부정기\"(GoTokyo)와 \"첫째·셋째 화요일\"(Tokyo Art Beat)로 다릅니다. 가격은 날짜마다 다릅니다.",
+   "verify_reason_ko": "시간과 휴관일은 2026년 12월 26일에 공식 페이지에서 본 2027년 1~3월 값입니다. 계절마다 바뀝니다. 가격은 날짜마다 다릅니다.",
    "maps_query": "チームラボボーダレス 麻布台ヒルズ",
+   "reason_ko": "빛의 작품이 방과 방을 옮겨 다니는 디지털 아트 미술관이에요. 그 사이를 걸으며 봐요.",
+   "hours_sources": [
+    "https://www.teamlab.art/jp/e/borderless-azabudai/"
+   ],
+   "exits": [
+    {
+     "station": "stn-kamiyacho",
+     "name": "5번 출구",
+     "min": 2,
+     "source": "https://www.teamlab.art/jp/e/borderless-azabudai/"
+    }
+   ],
+   "notes_ko": "2월 9일과 16일은 17시에 닫습니다(마지막 입장 16시). 역에서 지상으로 올라가지 말고 지하 통로로 갑니다.",
    "media": {
     "image": "media/places/teamlab-borderless.webp?v=d6106668",
     "thumb": "media/places/teamlab-borderless-sm.webp?v=dba4048d",
@@ -313,7 +393,7 @@
    "lng": 139.7406517,
    "hours": [
     {
-     "part": "Sky Room",
+     "part": "스카이룸",
      "open": "09:00",
      "close": "21:00"
     }
@@ -337,14 +417,21 @@
    "sources": [
     "https://tokyocheapo.com/restaurant/azabudai-hills-sky-cafe/",
     "https://tokyocheapo.com/place/azabudai-hills-sky-lobby",
-    "https://mydyney-github-io.pages.dev/posts/azabudai-hills-sky-room-sunset-view"
+    "https://mydyney-github-io.pages.dev/posts/azabudai-hills-sky-room-sunset-view",
+    "https://www.azabudai-hills.com/access/index.html"
    ],
    "verify": true,
    "verify_reason": "Hours/fee from a single blog.",
    "coords_source": "OSM Mori JP Tower",
-   "notes_ko": "도쿄타워를 가까이서 보는 전망. 해 질 녘과 밤이 좋습니다.",
+   "notes_ko": "아자부다이 힐즈는 가미야초역 5번 출구와 바로 이어집니다. 카페까지 걸리는 시간은 찾지 못했습니다.",
    "verify_reason_ko": "운영 시간과 요금이 블로그 한 곳에서 나온 정보입니다.",
    "maps_query": "ヒルズハウス スカイルーム カフェ＆バー 麻布台ヒルズ",
+   "reason_ko": "34층에서 도쿄타워를 가까이 바라보는 카페예요. 해 질 녘과 밤이 좋아요.",
+   "hours_sources": [
+    "https://tokyocheapo.com/restaurant/azabudai-hills-sky-cafe/",
+    "https://mydyney-github-io.pages.dev/posts/azabudai-hills-sky-room-sunset-view"
+   ],
+   "closed_ko": "정기 휴무는 확인 필요. 대관 행사로 닫을 수 있어요.",
    "media": {
     "image": "media/places/azabudai-sky-room.webp?v=df383609",
     "thumb": "media/places/azabudai-sky-room-sm.webp?v=84230b93",
@@ -359,7 +446,7 @@
   {
    "id": "arabica-azabudai",
    "name": {
-    "ko": "% 아라비카 아자부다이 힐즈 타워플라자",
+    "ko": "% 아라비카 (아자부다이 힐즈 4층)",
     "ja": "% ARABICA 麻布台ヒルズ タワープラザ",
     "en": "% Arabica Azabudai Hills Tower Plaza"
    },
@@ -368,7 +455,7 @@
    "lng": 139.7408051,
    "hours": [
     {
-     "part": "Cafe",
+     "part": "카페",
      "open": "11:00",
      "close": "20:00"
     }
@@ -380,18 +467,33 @@
    "price_jpy": null,
    "stay_min": 30,
    "rating": null,
-   "notes": "Second branch in Garden Plaza B1.",
-   "official_url": null,
+   "notes": "Second branch in Garden Plaza B, B1F.",
+   "official_url": "https://arabica.com/ja/locations",
    "sources": [
+    "https://arabica.com/ja/locations",
     "https://timeout.com/tokyo/restaurants/arabica-azabudai-hills-tower-plaza",
+    "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/arabica-tokyo",
     "https://soranews24.com/2023/11/30/our-top-3-cafes-in-azabudai-hills-tokyos-newest-and-possibly-swankiest-shopping-complex/"
    ],
-   "verify": true,
-   "verify_reason": "Sources from 2023.",
+   "verify": false,
    "coords_source": "OSM node 14097882249",
-   "notes_ko": "가든 플라자 지하 1층에 2호점이 있습니다.",
-   "verify_reason_ko": "2023년 출처입니다.",
+   "notes_ko": "타워 플라자 4층에 있습니다. 가미야초역 5번 출구와 건물이 바로 이어지지만, 카페까지 걸리는 시간은 찾지 못했습니다. 가든 플라자 B 지하 1층 지점은 8시에 엽니다.",
    "maps_query": "% ARABICA 麻布台ヒルズ タワープラザ",
+   "reason_ko": "교토에서 시작한 커피집이에요. 4층 발코니 자리에서 아자부다이 힐즈를 내려다봐요.",
+   "hours_sources": [
+    "https://arabica.com/ja/locations",
+    "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/arabica-tokyo"
+   ],
+   "closed_ko": "매일 열어요. 아자부다이 힐즈가 쉬는 날에는 함께 쉬어요.",
+   "media": {
+    "image": "media/places/arabica-azabudai.webp?v=9a524a9e",
+    "thumb": "media/places/arabica-azabudai-sm.webp?v=550f97ea",
+    "round": {
+     "zoom": 4.5,
+     "high": 30,
+     "light": "day"
+    }
+   },
    "map": "shiba"
   },
   {
@@ -406,7 +508,7 @@
    "lng": 139.732819,
    "hours": [
     {
-     "part": "Weekday lunch",
+     "part": "점심",
      "days": [
       "mon",
       "tue",
@@ -419,7 +521,7 @@
      "last_order": "15:00"
     },
     {
-     "part": "Weekday dinner",
+     "part": "저녁",
      "days": [
       "mon",
       "tue",
@@ -432,7 +534,7 @@
      "last_order": "20:00"
     },
     {
-     "part": "Weekend/holiday",
+     "part": "종일",
      "days": [
       "sat",
       "sun",
@@ -452,11 +554,9 @@
    "reservation": {
     "required": false
    },
-   "price_jpy": null,
    "stay_min": 60,
-   "rating": null,
    "notes": "Historic sarashina soba (white buckwheat).",
-   "official_url": null,
+   "official_url": "https://www.sarashina-horii.com/",
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/sarashina-horii",
     "https://www.gltjp.com/en/directory/item/17127/",
@@ -464,8 +564,19 @@
    ],
    "verify": false,
    "coords_source": "GSI address geocoder, block level (元麻布3-11-4); checked 2026-12-23 against OSM node 4842657327 (about 5 m away)",
-   "notes_ko": "하얀 메밀국수 \"사라시나 소바\"의 노포.",
    "maps_query": "総本家 更科堀井 麻布十番本店 東京都港区元麻布3-11-4",
+   "reason_ko": "하얀 메밀국수 '사라시나 소바'로 이름난 노포예요. 1789년에 문을 열었어요.",
+   "hours_sources": [
+    "https://www.sarashina-horii.com/azabu/"
+   ],
+   "exits": [
+    {
+     "station": "stn-azabu-juban",
+     "name": "7번 출구",
+     "min": 5,
+     "source": "https://www.sarashina-horii.com/azabu/"
+    }
+   ],
    "media": {
     "image": "media/places/sarashina-horii.webp?v=e879eb42",
     "thumb": "media/places/sarashina-horii-sm.webp?v=afe17fa3",
@@ -489,35 +600,38 @@
    "lng": 139.735489,
    "hours": [
     {
-     "part": "Shop",
+     "part": "가게",
      "open": "11:00",
      "close": "19:00"
     }
    ],
    "closed_days": [
     "tue",
-    "wed"
+    "wed?"
    ],
    "reservation": {
     "required": false,
     "note": "Queue for takeout taiyaki",
     "note_ko": "포장 타이야키는 줄을 섭니다."
    },
-   "price_jpy": null,
    "stay_min": 15,
-   "rating": null,
    "notes": "Original taiyaki shop (since 1909). Phone 03-3583-4975.",
-   "official_url": null,
    "sources": [
     "https://www.timeout.com/tokyo/restaurants/naniwaya",
     "https://s.tabelog.com/en/tokyo/A1307/A130702/13002775/"
    ],
    "verify": true,
-   "verify_reason": "Open 10:00 (Time Out) vs 11:00 (Tabelog).",
+   "verify_reason": "Open 10:00 (Time Out) vs 11:00 (Tabelog). Wednesdays: closed every week or only the third, by source.",
    "coords_source": "GSI address geocoder, block level (麻布十番1-8-14)",
-   "notes_ko": "타이야키 원조 가게(1909년 창업). 전화 03-3583-4975.",
-   "verify_reason_ko": "오픈 시간이 출처마다 다릅니다(Time Out 10:00 / 타베로그 11:00).",
+   "notes_ko": "전화 03-3583-4975.",
+   "verify_reason_ko": "오픈 시간이 출처마다 다릅니다(Time Out 10:00 / 타베로그 11:00). 수요일도 매주 쉰다는 곳과 셋째 주만 쉰다는 곳이 있습니다.",
    "maps_query": "浪花家総本店 東京都港区麻布十番1-8-14",
+   "reason_ko": "1909년에 문을 연 타이야키 원조 가게예요.",
+   "hours_sources": [
+    "https://s.tabelog.com/en/tokyo/A1307/A130702/13002775/",
+    "https://kinarino.jp/cat4/6144",
+    "https://serai.jp/gourmet/230132"
+   ],
    "media": {
     "image": "media/places/naniwaya.webp?v=f9a6a77c",
     "thumb": "media/places/naniwaya-sm.webp?v=5c4c0b8c",
@@ -1359,19 +1473,6 @@
  ],
  "stations": [
   {
-   "id": "stn-toranomon-hills",
-   "name": {
-    "ko": "도라노몬힐즈역",
-    "ja": "虎ノ門ヒルズ駅",
-    "en": "Toranomon Hills Stn"
-   },
-   "lines": [
-    "Tokyo Metro Hibiya"
-   ],
-   "lat": 35.6674688,
-   "lng": 139.7477648
-  },
-  {
    "id": "stn-kamiyacho",
    "name": {
     "ko": "가미야초역",
@@ -1384,6 +1485,20 @@
    "lat": 35.662964,
    "lng": 139.7450477,
    "map": "shiba"
+  },
+  {
+   "id": "stn-toranomon-hills",
+   "listed": false,
+   "name": {
+    "ko": "도라노몬힐즈역",
+    "ja": "虎ノ門ヒルズ駅",
+    "en": "Toranomon Hills Stn"
+   },
+   "lines": [
+    "Tokyo Metro Hibiya"
+   ],
+   "lat": 35.6674688,
+   "lng": 139.7477648
   },
   {
    "id": "stn-azabu-juban",
