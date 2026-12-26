@@ -95,12 +95,19 @@
     }
    ],
    "media": {
-    "image": "media/places/tokyo-tower.webp?v=18a1c87e",
-    "thumb": "media/places/tokyo-tower-sm.webp?v=e9590f82",
+    "image": "media/places/tokyo-tower.webp?v=810ee54a",
+    "thumb": "media/places/tokyo-tower-sm.webp?v=a9c3b091",
     "round": {
      "zoom": 2,
      "high": 333,
      "light": "dusk"
+    },
+    "photo": {
+     "by": "Kazuend",
+     "page": "https://commons.wikimedia.org/wiki/File:Shiba-koen,_aerial_view_on_Tokyo_Tower_at_dusk_(Unsplash).jpg",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "taken": "2015"
     }
    },
    "map": "shiba"
@@ -181,12 +188,19 @@
    ],
    "closed_ko": "경내는 매일 열어요. 보물전은 화요일에 쉬어요(공휴일이면 열어요).",
    "media": {
-    "image": "media/places/zojoji.webp?v=fe5477ae",
-    "thumb": "media/places/zojoji-sm.webp?v=640ae549",
+    "image": "media/places/zojoji.webp?v=f86d63a2",
+    "thumb": "media/places/zojoji-sm.webp?v=6ee3bdf9",
     "round": {
      "zoom": 5,
      "high": 36,
      "light": "day"
+    },
+    "photo": {
+     "by": "Supanut Arunoprayote",
+     "page": "https://commons.wikimedia.org/wiki/File:Z%C5%8Dj%C5%8D-ji_20241021.jpg",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/",
+     "taken": "2024"
     }
    },
    "map": "shiba"
@@ -231,12 +245,19 @@
    ],
    "maps_query": "35.6559025,139.748155",
    "media": {
-    "image": "media/places/shiba-park.webp?v=e388956e",
-    "thumb": "media/places/shiba-park-sm.webp?v=aa019067",
+    "image": "media/places/shiba-park.webp?v=32cdd427",
+    "thumb": "media/places/shiba-park-sm.webp?v=d6b595e1",
     "round": {
      "zoom": 3.4,
      "high": 0,
      "light": "dusk"
+    },
+    "photo": {
+     "by": "Dick Thomas Johnson",
+     "page": "https://commons.wikimedia.org/wiki/File:Minato_City_Shiba_Park_(53081195606).jpg",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0/",
+     "taken": "2023"
     }
    },
    "map": "shiba"
@@ -297,12 +318,19 @@
     }
    ],
    "media": {
-    "image": "media/places/atago-shrine.webp?v=486ab3b1",
-    "thumb": "media/places/atago-shrine-sm.webp?v=6759e0e7",
+    "image": "media/places/atago-shrine.webp?v=46ec4df1",
+    "thumb": "media/places/atago-shrine-sm.webp?v=3d8313ba",
     "round": {
      "zoom": 9,
      "high": 8,
      "light": "day"
+    },
+    "photo": {
+     "by": "Suicasmo",
+     "page": "https://commons.wikimedia.org/wiki/File:Atago-jinja_(Minato,_Tokyo)_20111129.jpg",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "taken": "2021"
     }
    },
    "map": "shiba"
@@ -371,12 +399,20 @@
    ],
    "notes_ko": "2월 9일과 16일은 17시에 닫습니다(마지막 입장 16시). 역에서 지상으로 올라가지 말고 지하 통로로 갑니다.",
    "media": {
-    "image": "media/places/teamlab-borderless.webp?v=d6106668",
-    "thumb": "media/places/teamlab-borderless-sm.webp?v=dba4048d",
+    "image": "media/places/teamlab-borderless.webp?v=18daae70",
+    "thumb": "media/places/teamlab-borderless-sm.webp?v=f87e18f0",
     "round": {
      "zoom": 4.5,
      "high": 43,
      "light": "day"
+    },
+    "photo": {
+     "by": "Supanut Arunoprayote",
+     "page": "https://commons.wikimedia.org/wiki/File:Azabudai_Hills_Garden_Plaza_A_and_B_20241021.jpg",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/",
+     "taken": "2024",
+     "note_ko": "팀랩이 있는 아자부다이 힐즈의 바깥 모습이에요. 전시 작품은 저작권이 있어서 싣지 않았어요."
     }
    },
    "map": "shiba"
@@ -433,12 +469,20 @@
    ],
    "closed_ko": "정기 휴무는 확인 필요. 대관 행사로 닫을 수 있어요.",
    "media": {
-    "image": "media/places/azabudai-sky-room.webp?v=df383609",
-    "thumb": "media/places/azabudai-sky-room-sm.webp?v=84230b93",
+    "image": "media/places/azabudai-sky-room.webp?v=239d0169",
+    "thumb": "media/places/azabudai-sky-room-sm.webp?v=f308d5d3",
     "round": {
      "zoom": 1.9,
      "high": 330,
      "light": "night"
+    },
+    "photo": {
+     "by": "Suicasmo",
+     "page": "https://commons.wikimedia.org/wiki/File:View_from_Azabudai_Hills_Mori_JP_Tower_20240329-2.jpg",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "taken": "2024",
+     "note_ko": "카페가 있는 모리 JP 타워에서 내다본 모습이에요."
     }
    },
    "map": "shiba"
@@ -578,12 +622,19 @@
     }
    ],
    "media": {
-    "image": "media/places/sarashina-horii.webp?v=e879eb42",
-    "thumb": "media/places/sarashina-horii-sm.webp?v=afe17fa3",
+    "image": "media/places/sarashina-horii.webp?v=64b79284",
+    "thumb": "media/places/sarashina-horii-sm.webp?v=f4b64340",
     "round": {
      "zoom": 9,
      "high": 23,
      "light": "day"
+    },
+    "photo": {
+     "by": "江戸村のとくぞう",
+     "page": "https://commons.wikimedia.org/wiki/File:Sarashina_Horii4.JPG",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "taken": "2016"
     }
    },
    "map": "shiba"
@@ -633,12 +684,19 @@
     "https://serai.jp/gourmet/230132"
    ],
    "media": {
-    "image": "media/places/naniwaya.webp?v=f9a6a77c",
-    "thumb": "media/places/naniwaya-sm.webp?v=5c4c0b8c",
+    "image": "media/places/naniwaya.webp?v=78298f53",
+    "thumb": "media/places/naniwaya-sm.webp?v=84859647",
     "round": {
      "zoom": 9,
      "high": 20,
      "light": "day"
+    },
+    "photo": {
+     "by": "江戸村のとくぞう",
+     "page": "https://commons.wikimedia.org/wiki/File:Naniwaya_Sohonten1.JPG",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "taken": "2009"
     }
    },
    "map": "shiba"
@@ -757,6 +815,17 @@
     "https://www.timeout.jp/tokyo/ja/レストラン/blue-bottle-coffee-shibuya-cafe",
     "https://www.fashionsnap.com/article/2021-04-02/bluebottlecoffee-shibuya/"
    ],
+   "media": {
+    "image": "media/places/blue-bottle-shibuya.webp?v=564fda1a",
+    "photo": {
+     "by": "Syced",
+     "page": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E8%B0%B7%E5%85%AC%E5%9C%92.jpg",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "taken": "2021",
+     "note_ko": "기타야 공원 안쪽의 나무로 두른 건물이 카페예요."
+    }
+   },
    "map": "shibuya"
   },
   {
@@ -808,6 +877,16 @@
    "sources": [
     "https://www.miyashita-park.tokyo"
    ],
+   "media": {
+    "image": "media/places/miyashita-park.webp?v=b4280d6a",
+    "photo": {
+     "by": "Nesnad",
+     "page": "https://commons.wikimedia.org/wiki/File:Miyashita_Park_-_twilight_-_2024_Dec_15_various.jpeg",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/",
+     "taken": "2024"
+    }
+   },
    "map": "shibuya"
   },
   {
@@ -947,6 +1026,16 @@
    "sources": [
     "http://www.omotesandohills.com"
    ],
+   "media": {
+    "image": "media/places/omotesando-hills.webp?v=b4ef91a0",
+    "photo": {
+     "by": "RuinDig/Yuki Uchida",
+     "page": "https://commons.wikimedia.org/wiki/File:Tokyo-Omotesando---2026-04-29_002.jpg",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/",
+     "taken": "2026"
+    }
+   },
    "map": "shibuya"
   },
   {
@@ -994,6 +1083,16 @@
     "https://www.ralphlauren.global/flagship-stores/tokyo/70701450",
     "https://omotesando.or.jp/shop/163/"
    ],
+   "media": {
+    "image": "media/places/ralph-lauren-omotesando.webp?v=0e1c7087",
+    "photo": {
+     "by": "Wideangle",
+     "page": "https://commons.wikimedia.org/wiki/File:Ralph_Lauren_Omotesando.jpg",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "taken": "2008"
+    }
+   },
    "map": "shibuya"
   },
   {
@@ -1042,6 +1141,17 @@
     "https://omotesando.or.jp/shop/163/",
     "https://www.ralphlauren.global/flagship-stores/tokyo/70701450"
    ],
+   "media": {
+    "image": "media/places/rrl-omotesando.webp?v=1cfd39a2",
+    "photo": {
+     "by": "Fumihiko Ueno",
+     "page": "https://commons.wikimedia.org/wiki/File:Illuminated_House_-_panoramio.jpg",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/",
+     "taken": "2009",
+     "note_ko": "매장이 있는 랄프로렌 오모테산도 건물이에요."
+    }
+   },
    "map": "shibuya"
   },
   {
@@ -1215,6 +1325,16 @@
    "sources": [
     "https://www.gltjp.com/ja/directory/item/14293/"
    ],
+   "media": {
+    "image": "media/places/big-time-shimokitazawa.webp?v=34471d26",
+    "photo": {
+     "by": "運転太郎",
+     "page": "https://commons.wikimedia.org/wiki/File:2_Chome_Kitazawa,_Setagaya-ku,_T%C5%8Dky%C5%8D-to_155-0031,_Japan_-_panoramio_(82).jpg",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/",
+     "taken": "2016"
+    }
+   },
    "map": "shimokitazawa"
   },
   {
