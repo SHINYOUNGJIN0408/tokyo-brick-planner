@@ -1194,6 +1194,82 @@
    "map": "shibuya"
   },
   {
+   "id": "shibuya-scramble-square",
+   "name": {
+    "ko": "시부야 스크램블 스퀘어",
+    "ja": "渋谷スクランブルスクエア",
+    "en": "SHIBUYA SCRAMBLE SQUARE"
+   },
+   "category": "mall",
+   "address_ja": "東京都渋谷区渋谷2-24-12",
+   "lat": 35.6583674,
+   "lng": 139.7022212,
+   "coords_source": "middle of the outline of OSM way 617560918",
+   "building": "617560918",
+   "reason_ko": "시부야역 바로 위에 선 230m 빌딩이에요. 아래층은 쇼핑몰과 식당이고, 옥상 전망대 시부야 스카이에서 스크램블 교차로를 내려다봐요.",
+   "maps_query": "渋谷スクランブルスクエア 東京都渋谷区渋谷2-24-12",
+   "hours": [
+    {
+     "part": "매장",
+     "open": "10:00",
+     "close": "21:00"
+    },
+    {
+     "part": "식당(12·13층)",
+     "open": "11:00",
+     "close": "23:00"
+    },
+    {
+     "part": "시부야 스카이",
+     "open": "10:00",
+     "close": "22:30",
+     "last_entry": "21:20"
+    }
+   ],
+   "closed_ko": "1월 1일. 임시 휴관이 있을 수 있어요",
+   "hours_note_ko": "가게마다 다를 수 있어요. 바람이 세거나 날씨가 나쁘면 시부야 스카이의 옥상이 닫혀요.",
+   "hours_sources": [
+    "https://www.shibuya-scramble-square.com/shops_restaurants/",
+    "https://www.shibuya-scramble-square.com/assets/pdf/about/20260326scsq.pdf"
+   ],
+   "reservation": {
+    "required": false,
+    "note_ko": "매장과 식당은 그냥 들어가요. 시부야 스카이는 입장 시각이 정해진 표가 필요하고, 2주 전 0시(일본 시간)부터 웹에서 팔아요. 창구에서 사면 300엔 비싸요."
+   },
+   "price_jpy": {
+    "sky_adult_web_day": 2700,
+    "sky_adult_web_late": 3400,
+    "sky_child": 1200
+   },
+   "stay_min": 90,
+   "exits": [
+    {
+     "station": "stn-shibuya",
+     "name": "B6 출구(건물과 바로 이어짐)",
+     "min": 1,
+     "source": "https://www.shibuya-scramble-square.com/access/"
+    }
+   ],
+   "official_url": "https://www.shibuya-scramble-square.com/",
+   "sources": [
+    "https://www.shibuya-scramble-square.com/access/",
+    "https://www.shibuya-scramble-square.com/sky/ticket/",
+    "https://www.shibuya-scramble-square.com/assets/pdf/about/20250325scsq.pdf"
+   ],
+   "media": {
+    "image": "media/places/shibuya-scramble-square.webp?v=6f80b1b4",
+    "photo": {
+     "by": "John (@jleungstock)",
+     "page": "https://unsplash.com/photos/an-aerial-view-of-a-city-at-night-VT4QPwbEKF4",
+     "license": "Unsplash License",
+     "license_url": "https://unsplash.com/license",
+     "taken": "2024",
+     "note_ko": "높은 곳에서 내려다본 스크램블 교차로예요. 이 건물 옥상의 시부야 스카이에서도 교차로가 보여요."
+    }
+   },
+   "map": "shibuya"
+  },
+  {
    "id": "junky-special",
    "name": {
     "ko": "정키 스페셜",

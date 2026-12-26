@@ -28,7 +28,7 @@
    }
   },
   "shibuya": {
-   "file": "maps/shibuya.json?v=1552bc04",
+   "file": "maps/shibuya.json?v=dd564ec0",
    "bounds": {
     "x0": -952,
     "x1": 952,
@@ -131,7 +131,8 @@
     "omotesando-hills",
     "ralph-lauren-omotesando",
     "rrl-omotesando",
-    "real-mccoys-tokyo"
+    "real-mccoys-tokyo",
+    "shibuya-scramble-square"
    ],
    "stations": [
     "stn-shibuya",
@@ -773,6 +774,10 @@
    651,
    697
   ],
+  "beams-shibuya>shibuya-scramble-square": [
+   853,
+   842
+  ],
   "beams-shibuya>stn-shibuya": [
    786
   ],
@@ -817,6 +822,10 @@
    658,
    704
   ],
+  "pilgrim-surf-supply>shibuya-scramble-square": [
+   838,
+   826
+  ],
   "pilgrim-surf-supply>stn-shibuya": [
    771
   ],
@@ -857,6 +866,10 @@
    677,
    723
   ],
+  "blue-bottle-shibuya>shibuya-scramble-square": [
+   893,
+   892
+  ],
   "blue-bottle-shibuya>stn-shibuya": [
    826
   ],
@@ -893,6 +906,10 @@
    565,
    578
   ],
+  "miyashita-park>shibuya-scramble-square": [
+   501,
+   485
+  ],
   "miyashita-park>stn-shibuya": [
    501
   ],
@@ -925,6 +942,10 @@
    354,
    639
   ],
+  "journal-standard-omotesando>shibuya-scramble-square": [
+   1000,
+   1010
+  ],
   "journal-standard-omotesando>stn-shibuya": [
    1001
   ],
@@ -953,6 +974,10 @@
    418,
    660
   ],
+  "ragtag-harajuku>shibuya-scramble-square": [
+   1064,
+   1032
+  ],
   "ragtag-harajuku>stn-shibuya": [
    1064
   ],
@@ -977,6 +1002,10 @@
    682,
    695
   ],
+  "omotesando-hills>shibuya-scramble-square": [
+   1476,
+   1590
+  ],
   "omotesando-hills>stn-shibuya": [
    1476
   ],
@@ -997,6 +1026,10 @@
    588,
    595
   ],
+  "ralph-lauren-omotesando>shibuya-scramble-square": [
+   1450,
+   1490
+  ],
   "ralph-lauren-omotesando>stn-shibuya": [
    1450
   ],
@@ -1013,6 +1046,10 @@
    564,
    961
   ],
+  "rrl-omotesando>shibuya-scramble-square": [
+   1449,
+   1856
+  ],
   "rrl-omotesando>stn-shibuya": [
    1449
   ],
@@ -1025,6 +1062,10 @@
   "rrl-omotesando>stn-omotesando": [
    640
   ],
+  "real-mccoys-tokyo>shibuya-scramble-square": [
+   1005,
+   967
+  ],
   "real-mccoys-tokyo>stn-shibuya": [
    1005
   ],
@@ -1036,6 +1077,18 @@
   ],
   "real-mccoys-tokyo>stn-omotesando": [
    1068
+  ],
+  "shibuya-scramble-square>stn-shibuya": [
+   113
+  ],
+  "shibuya-scramble-square>stn-harajuku": [
+   1540
+  ],
+  "shibuya-scramble-square>stn-meiji-jingumae": [
+   1291
+  ],
+  "shibuya-scramble-square>stn-omotesando": [
+   1315
   ],
   "junky-special>stn-shinjuku": [
    951
@@ -1105,5 +1158,5 @@
    1038
   ]
  },
- "version": "my41ccjo"
+ "version": "my46nsr6"
 }
