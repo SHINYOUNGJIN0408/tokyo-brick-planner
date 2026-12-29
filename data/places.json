@@ -1665,6 +1665,543 @@
     "https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/tensuke"
    ],
    "map": "koenji"
+  },
+  {
+   "id": "ginza-six",
+   "name": {
+    "ko": "긴자 식스",
+    "ja": "GINZA SIX",
+    "en": "GINZA SIX"
+   },
+   "category": "mall",
+   "address_ja": "東京都中央区銀座6-10-1",
+   "lat": 35.6695624,
+   "lng": 139.7640532,
+   "coords_source": "middle of the outline of OSM way 488225309, as in Overture Maps 2026-12-16.0",
+   "reason_ko": "패션 브랜드와 식당, 츠타야 서점이 모인 큰 쇼핑몰이에요. 옥상 정원에 올라가면 긴자 거리가 내려다보여요.",
+   "maps_query": "GINZA SIX 東京都中央区銀座6-10-1",
+   "hours": [
+    {
+     "part": "매장·카페",
+     "open": "10:30",
+     "close": "20:30"
+    },
+    {
+     "part": "식당(6·13층)",
+     "open": "11:00",
+     "close": "23:00"
+    }
+   ],
+   "closed_ko": "1월 1일과 2일. 그 밖의 휴관일은 정해져 있지 않아요",
+   "hours_note_ko": "1월 3일에는 매장이 20:00, 식당이 22:30에 닫아요. 가게마다 다를 수 있어요.",
+   "hours_sources": [
+    "https://www.ginza.jp/landmark/12686",
+    "https://ginza6.tokyo/news/detail/info/224389/"
+   ],
+   "stay_min": 90,
+   "exits": [
+    {
+     "station": "stn-ginza",
+     "name": "A3 출구",
+     "min": 2,
+     "source": "https://www.ginza.jp/landmark/12686"
+    }
+   ],
+   "official_url": "https://ginza6.tokyo/",
+   "sources": [
+    "https://www.gotokyo.org/jp/spot/260/index.html",
+    "https://www.ginza.jp/landmark/12686"
+   ],
+   "media": {
+    "image": "media/places/ginza-six.webp?v=ab601d45",
+    "photo": {
+     "by": "ITA-ATU",
+     "page": "https://commons.wikimedia.org/wiki/File:Ginza_Six_01.jpg",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "taken": "2017"
+    }
+   },
+   "map": "ginza"
+  },
+  {
+   "id": "dover-street-market-ginza",
+   "name": {
+    "ko": "도버 스트리트 마켓 긴자",
+    "ja": "ドーバー ストリート マーケット ギンザ",
+    "en": "DOVER STREET MARKET GINZA"
+   },
+   "category": "select",
+   "address_ja": "東京都中央区銀座6-9-5 ギンザコマツ西館",
+   "lat": 35.6704534,
+   "lng": 139.7631727,
+   "coords_source": "middle of the outline of OSM way 149314584, as in Overture Maps 2026-12-16.0",
+   "reason_ko": "꼼데가르송의 가와쿠보 레이가 만든 편집샵이에요. 층마다 브랜드들이 저마다 다르게 꾸민 자리가 이어져요.",
+   "maps_query": "ドーバー ストリート マーケット ギンザ 東京都中央区銀座6-9-5 ギンザコマツ西館",
+   "hours": [
+    {
+     "open": "11:00",
+     "close": "20:00"
+    }
+   ],
+   "closed_ko": "정해진 휴무일이 없어요. 새해 첫날 무렵은 확인하지 못했어요",
+   "hours_sources": [
+    "https://mitsui-shopping-park.com/urban/komatsu/store/600264.html",
+    "https://www.timeout.com/tokyo/shopping/dover-street-market-ginza"
+   ],
+   "stay_min": 50,
+   "exits": [
+    {
+     "station": "stn-ginza",
+     "name": "A2 출구",
+     "min": 2,
+     "source": "https://tokyoartbeat.com/en/venues/-/dover-street-market-ginza"
+    }
+   ],
+   "official_url": "https://ginza.doverstreetmarket.com/",
+   "sources": [
+    "https://tokyoartbeat.com/en/venues/-/dover-street-market-ginza",
+    "https://www.wwdjapan.com/articles/1503402"
+   ],
+   "map": "ginza"
+  },
+  {
+   "id": "uniqlo-ginza",
+   "name": {
+    "ko": "유니클로 긴자점",
+    "ja": "ユニクロ 銀座店",
+    "en": "UNIQLO GINZA"
+   },
+   "category": "shop",
+   "address_ja": "東京都中央区銀座6-9-5 ギンザコマツ東館",
+   "lat": 35.6702113,
+   "lng": 139.7634569,
+   "coords_source": "middle of the outline of OSM way 195551649, as in Overture Maps 2026-12-16.0",
+   "reason_ko": "1층부터 12층까지 건물 전체가 유니클로인 큰 매장이에요. 남성 옷만 모은 층이 따로 있어요.",
+   "maps_query": "ユニクロ 銀座店 東京都中央区銀座6-9-5 ギンザコマツ東館",
+   "hours": [
+    {
+     "open": "11:00",
+     "close": "21:00"
+    }
+   ],
+   "closed_ko": "1월 1일",
+   "hours_sources": [
+    "https://www.ginza.jp/landmark/9743"
+   ],
+   "stay_min": 45,
+   "exits": [
+    {
+     "station": "stn-ginza",
+     "name": "A2 출구",
+     "min": 4,
+     "source": "https://www.timeout.jp/tokyo/ja/%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0/uniqlo-ginza"
+    }
+   ],
+   "official_url": "https://www.uniqlo.com/jp/ja/",
+   "sources": [
+    "https://www.ginza.jp/landmark/9743",
+    "https://www.fashion-press.net/maps/9055"
+   ],
+   "media": {
+    "image": "media/places/uniqlo-ginza.webp?v=092029b7",
+    "photo": {
+     "by": "Wpcpey",
+     "page": "https://commons.wikimedia.org/wiki/File:Uniqlo_Ginza_2018.jpg",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "taken": "2018"
+    }
+   },
+   "map": "ginza"
+  },
+  {
+   "id": "beams-ginza",
+   "name": {
+    "ko": "빔즈 긴자",
+    "ja": "ビームス 銀座",
+    "en": "BEAMS GINZA"
+   },
+   "category": "select",
+   "address_ja": "東京都中央区銀座4-4-1 2F・3F",
+   "lat": 35.672394,
+   "lng": 139.765178,
+   "coords_source": "Overture Maps places 2026-12-16.0",
+   "reason_ko": "2층에는 캐주얼, 3층에는 남성 정장과 구두가 있는 편집샵이에요. 건물 2층과 3층이라 입구를 잘 봐야 해요.",
+   "maps_query": "ビームス 銀座 東京都中央区銀座4-4-1 2F・3F",
+   "hours": [
+    {
+     "open": "11:00",
+     "close": "20:00"
+    }
+   ],
+   "closed_ko": "정해진 휴무일이 없어요. 새해 첫날 무렵은 확인하지 못했어요",
+   "hours_note_ko": "긴자역에서 걸어서 1분쯤이에요. 가까운 출구 번호는 찾지 못했어요.",
+   "hours_sources": [
+    "https://www.fashion-press.net/maps/55970",
+    "https://loco.yahoo.co.jp/place/g-T7zlDrrr9Fo/"
+   ],
+   "stay_min": 30,
+   "official_url": "https://www.beams.co.jp/",
+   "sources": [
+    "https://www.gltjp.com/en/directory/item/beams/",
+    "https://www.fashion-press.net/maps/55970"
+   ],
+   "map": "ginza"
+  },
+  {
+   "id": "hankyu-mens-tokyo",
+   "name": {
+    "ko": "한큐 멘즈 도쿄",
+    "ja": "阪急メンズ東京",
+    "en": "HANKYU MEN'S TOKYO"
+   },
+   "category": "mall",
+   "address_ja": "東京都千代田区有楽町2-5-1",
+   "lat": 35.67369,
+   "lng": 139.762514,
+   "coords_source": "west tower of Yurakucho Marion, where its sign hangs; Overture Maps places 2026-12-16.0 of shops inside",
+   "reason_ko": "유라쿠초 마리온의 서쪽 건물 전체가 남성 패션인 백화점이에요. RRL과 리바이스가 있고, 지하부터 위층까지 옷과 구두, 향수가 이어져요.",
+   "maps_query": "阪急メンズ東京 東京都千代田区有楽町2-5-1",
+   "hours": [
+    {
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "open": "12:00",
+     "close": "20:00"
+    },
+    {
+     "days": [
+      "sat",
+      "sun",
+      "holiday"
+     ],
+     "open": "11:00",
+     "close": "20:00"
+    }
+   ],
+   "closed_ko": "1월 1일과 2일. 그 밖의 휴무일은 정해져 있지 않아요",
+   "hours_sources": [
+    "https://global.hankyu-hanshin-dept.co.jp/ja/store/menstokyo/",
+    "https://www.gltjp.com/ja/directory/item/14309/"
+   ],
+   "stay_min": 60,
+   "exits": [
+    {
+     "station": "stn-yurakucho",
+     "name": "긴자 출구(銀座口)",
+     "min": 1,
+     "source": "https://epark.jp/shopinfo/ozr655888/"
+    },
+    {
+     "station": "stn-ginza",
+     "name": "C4 출구",
+     "min": 1,
+     "source": "https://epark.jp/shopinfo/ozr655888/"
+    }
+   ],
+   "official_url": "https://global.hankyu-hanshin-dept.co.jp/ja/store/menstokyo/",
+   "sources": [
+    "https://visit-chiyoda.tokyo/app/spot/detail/392",
+    "https://www.timeout.com/tokyo/shopping/hankyu-mens-tokyo"
+   ],
+   "media": {
+    "image": "media/places/hankyu-mens-tokyo.webp?v=e986d28d",
+    "photo": {
+     "by": "Kakidai",
+     "page": "https://commons.wikimedia.org/wiki/File:Yurakucho_Marion.jpg",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "taken": "2016",
+     "note_ko": "왼쪽 건물이 한큐 멘즈 도쿄예요. 가운데와 오른쪽은 루미네와 영화관이 있는 건물이에요."
+    }
+   },
+   "map": "ginza"
+  },
+  {
+   "id": "itoya-ginza",
+   "name": {
+    "ko": "이토야",
+    "ja": "銀座 伊東屋 本店",
+    "en": "G.ITOYA"
+   },
+   "category": "goods",
+   "address_ja": "東京都中央区銀座2-7-15",
+   "lat": 35.672982,
+   "lng": 139.7673795,
+   "coords_source": "middle of the outline of OSM way 103509438, as in Overture Maps 2026-12-16.0",
+   "reason_ko": "1904년에 문을 연 문구점이에요. 빨간 클립 간판 아래 열두 층에 펜, 종이, 카드, 여행 용품이 층마다 나뉘어 있어요.",
+   "maps_query": "銀座 伊東屋 本店 東京都中央区銀座2-7-15",
+   "hours": [
+    {
+     "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+     ],
+     "open": "10:00",
+     "close": "20:00"
+    },
+    {
+     "days": [
+      "sun",
+      "holiday"
+     ],
+     "open": "10:00",
+     "close": "19:00"
+    }
+   ],
+   "closed_ko": "1월 1일",
+   "hours_sources": [
+    "https://www.ginza.jp/shop/1030",
+    "https://www.enjoytokyo.jp/spot/s_13002906/"
+   ],
+   "stay_min": 45,
+   "exits": [
+    {
+     "station": "stn-ginza-itchome",
+     "name": "8번 출구",
+     "min": 1,
+     "source": "https://www.timeout.jp/tokyo/ja/%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0/ginza-itoya-honten"
+    }
+   ],
+   "official_url": "https://www.ito-ya.co.jp/",
+   "sources": [
+    "https://www.ginza.jp/shop/1030"
+   ],
+   "media": {
+    "image": "media/places/itoya-ginza.webp?v=ac0d988c",
+    "photo": {
+     "by": "Beryllium Transistor",
+     "page": "https://commons.wikimedia.org/wiki/File:Itoya_ginza.jpg",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "taken": "2022"
+    }
+   },
+   "map": "ginza"
+  },
+  {
+   "id": "muji-ginza",
+   "name": {
+    "ko": "무인양품 긴자",
+    "ja": "無印良品 銀座",
+    "en": "MUJI GINZA"
+   },
+   "category": "goods",
+   "address_ja": "東京都中央区銀座3-3-5",
+   "lat": 35.6733012,
+   "lng": 139.7655372,
+   "coords_source": "middle of the outline of OSM way 149155888, as in Overture Maps 2026-12-16.0",
+   "reason_ko": "무인양품에서 가장 앞세우는 큰 매장이에요. 1층에 빵집, 지하에 식당, 6층에 전시장이 있어요.",
+   "maps_query": "無印良品 銀座 東京都中央区銀座3-3-5",
+   "hours": [
+    {
+     "open": "11:00",
+     "close": "21:00"
+    }
+   ],
+   "closed_ko": "정해진 휴무일이 없어요. 새해 첫날 무렵은 확인하지 못했어요",
+   "hours_note_ko": "지하 식당은 20:30까지 주문을 받아요.",
+   "hours_sources": [
+    "https://www.muji.com/jp/ja/shop/046604/articles/info/1670131",
+    "https://www.muji.com/flagship/ginza/ja/"
+   ],
+   "stay_min": 50,
+   "exits": [
+    {
+     "station": "stn-ginza",
+     "name": "B4 출구",
+     "min": 3,
+     "source": "https://www.timeout.jp/tokyo/ja/%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0/%E7%84%A1%E5%8D%B0%E8%89%AF%E5%93%81-%E9%8A%80%E5%BA%A7"
+    },
+    {
+     "station": "stn-ginza-itchome",
+     "name": "5번 출구",
+     "min": 3,
+     "source": "https://www.muji.com/jp/ja/shop/046604/articles/info/287506"
+    }
+   ],
+   "official_url": "https://www.muji.com/flagship/ginza/ja/",
+   "sources": [
+    "https://www.muji.com/flagship/ginza/",
+    "https://www.muji.com/jp/ja/shop/046604/articles/info/287506"
+   ],
+   "map": "ginza"
+  },
+  {
+   "id": "ginza-sony-park",
+   "name": {
+    "ko": "긴자 소니 파크",
+    "ja": "Ginza Sony Park",
+    "en": "GINZA SONY PARK"
+   },
+   "category": "attraction",
+   "address_ja": "東京都中央区銀座5-3-1",
+   "lat": 35.6721282,
+   "lng": 139.7631981,
+   "coords_source": "middle of the outline of OSM way 39520708, as in Overture Maps 2026-12-16.0",
+   "reason_ko": "옛 소니 빌딩 자리에 새로 지은 콘크리트 건물이에요. 층마다 음악, 게임, 그림 같은 전시가 바뀌면서 열려요.",
+   "maps_query": "Ginza Sony Park 東京都中央区銀座5-3-1",
+   "hours": [
+    {
+     "open": "11:00",
+     "close": "19:00"
+    }
+   ],
+   "closed_days": [
+    "dec_28-dec_31",
+    "jan_1-jan_3"
+   ],
+   "closed_ko": "12월 28일~1월 3일과 점검하는 날",
+   "hours_note_ko": "전시에 따라 시간이 바뀔 수 있어요. 무엇을 하는지 홈페이지에서 먼저 보세요.",
+   "hours_sources": [
+    "https://www.ginzasonypark.com/visit/",
+    "https://www.ginza.jp/shop/31012"
+   ],
+   "stay_min": 40,
+   "exits": [
+    {
+     "station": "stn-ginza",
+     "name": "B9 출구(건물과 바로 이어짐)",
+     "min": 1,
+     "source": "https://www.ginza.jp/shop/31012"
+    }
+   ],
+   "official_url": "https://www.ginzasonypark.com/",
+   "sources": [
+    "https://www.ginzasonypark.com/visit/"
+   ],
+   "media": {
+    "image": "media/places/ginza-sony-park.webp?v=1ab89fce",
+    "photo": {
+     "by": "Gungun01",
+     "page": "https://commons.wikimedia.org/wiki/File:Ginza_Sony_Park.jpg",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "taken": "2025"
+    }
+   },
+   "map": "ginza"
+  },
+  {
+   "id": "wako-ginza",
+   "name": {
+    "ko": "와코 시계탑",
+    "ja": "和光 / SEIKO HOUSE",
+    "en": "WAKO (SEIKO HOUSE GINZA)"
+   },
+   "category": "attraction",
+   "address_ja": "東京都中央区銀座4-5-11",
+   "lat": 35.6716445,
+   "lng": 139.7650228,
+   "coords_source": "middle of the outline of OSM way 103509469, as in Overture Maps 2026-12-16.0",
+   "reason_ko": "긴자 네거리 모퉁이에 1932년부터 서 있는 시계탑이에요. 긴자의 상징으로 꼽히는 건물이고, 안에서는 시계와 장신구를 팔아요.",
+   "maps_query": "和光 / SEIKO HOUSE 東京都中央区銀座4-5-11",
+   "hours": [
+    {
+     "open": "11:00",
+     "close": "19:00"
+    }
+   ],
+   "closed_ko": "새해 연휴에 쉬어요(날짜는 확인하지 못했어요)",
+   "hours_note_ko": "시계탑은 밖에서 언제든 볼 수 있어요.",
+   "hours_sources": [
+    "https://www.gotokyo.org/jp/spot/658/index.html",
+    "https://www.seiko.co.jp/en/seiko_house_ginza/access/"
+   ],
+   "stay_min": 20,
+   "exits": [
+    {
+     "station": "stn-ginza",
+     "name": "A10 출구",
+     "min": 1,
+     "source": "https://www.gotokyo.org/jp/spot/658/index.html"
+    }
+   ],
+   "official_url": "https://www.wako.co.jp/",
+   "sources": [
+    "https://www.gotokyo.org/jp/spot/658/index.html",
+    "https://www.seiko.co.jp/en/seiko_house_ginza/history"
+   ],
+   "media": {
+    "image": "media/places/wako-ginza.webp?v=fa5dae14",
+    "photo": {
+     "by": "Kakidai",
+     "page": "https://commons.wikimedia.org/wiki/File:Ginza-WAKO_2012.JPG",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "taken": "2012"
+    }
+   },
+   "map": "ginza"
+  },
+  {
+   "id": "kabukiza",
+   "name": {
+    "ko": "가부키자",
+    "ja": "歌舞伎座",
+    "en": "KABUKIZA THEATRE"
+   },
+   "category": "attraction",
+   "address_ja": "東京都中央区銀座4-12-15",
+   "lat": 35.669425,
+   "lng": 139.767757,
+   "coords_source": "front of the theatre (OSM relation 4859313), Overture Maps places 2026-12-16.0",
+   "reason_ko": "기와지붕을 얹은 가부키 전용 극장이에요. 한 막만 보는 싼 자리가 있고, 공연을 안 봐도 지하 기념품 광장과 옥상 정원에 들어갈 수 있어요.",
+   "maps_query": "歌舞伎座 東京都中央区銀座4-12-15",
+   "hours": [
+    {
+     "part": "옥상 정원",
+     "open": "10:00",
+     "close": "19:00"
+    }
+   ],
+   "closed_ko": "옥상 정원은 비바람이 심하면 닫아요. 1월 공연은 2일(토)~26일(화)이고 8일과 18일은 쉬어요",
+   "hours_note_ko": "1월 공연은 11:00와 16:30에 시작해요.",
+   "hours_sources": [
+    "https://www.chuoku-machikadotenjikan.jp/feature/special03_ginza_kyobashi01.html",
+    "https://www.kabuki-bito.jp/theaters/kabukiza/play/997/"
+   ],
+   "reservation": {
+    "required": false,
+    "note_ko": "옥상 정원과 지하 광장은 그냥 들어가요. 한 막만 보는 자리(一幕見席)는 전날 12시부터 웹에서 카드로 사거나, 당일에 창구에서 사요. 막마다 1,000~3,500엔쯤이에요."
+   },
+   "stay_min": 40,
+   "exits": [
+    {
+     "station": "stn-higashi-ginza",
+     "name": "3번 출구",
+     "min": 1,
+     "source": "https://rurubu.jp/andmore/spot/80010668"
+    }
+   ],
+   "official_url": "https://www.kabuki-za.co.jp/",
+   "sources": [
+    "https://www.gotokyo.org/jp/spot/29/index.html",
+    "https://www.kabuki-za.co.jp/archive/info/244.html",
+    "https://www.shochiku.co.jp/play/schedules/detail/kabukiza_202701/",
+    "https://matcha-jp.com/jp/1198"
+   ],
+   "media": {
+    "image": "media/places/kabukiza.webp?v=aa75a6cc",
+    "photo": {
+     "by": "Kakidai",
+     "page": "https://commons.wikimedia.org/wiki/File:2019_Kabuki-za.jpg",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "taken": "2019"
+    }
+   },
+   "map": "ginza"
   }
  ],
  "stations": [
@@ -1853,6 +2390,50 @@
     "http://on-ko-ki-shin.com/access.html"
    ],
    "map": "koenji"
+  },
+  {
+   "id": "stn-ginza",
+   "name": {
+    "ko": "긴자역",
+    "ja": "銀座駅",
+    "en": "Ginza Stn"
+   },
+   "lat": 35.6714622,
+   "lng": 139.7652995,
+   "map": "ginza"
+  },
+  {
+   "id": "stn-higashi-ginza",
+   "name": {
+    "ko": "히가시긴자역",
+    "ja": "東銀座駅",
+    "en": "Higashi-ginza Stn"
+   },
+   "lat": 35.6698189,
+   "lng": 139.7672583,
+   "map": "ginza"
+  },
+  {
+   "id": "stn-ginza-itchome",
+   "name": {
+    "ko": "긴자잇초메역",
+    "ja": "銀座一丁目駅",
+    "en": "Ginza-itchome Stn"
+   },
+   "lat": 35.6743469,
+   "lng": 139.7670332,
+   "map": "ginza"
+  },
+  {
+   "id": "stn-yurakucho",
+   "name": {
+    "ko": "유라쿠초역",
+    "ja": "有楽町駅",
+    "en": "Yurakucho Stn"
+   },
+   "lat": 35.6749572,
+   "lng": 139.7630446,
+   "map": "ginza"
   }
  ],
  "excluded": [
