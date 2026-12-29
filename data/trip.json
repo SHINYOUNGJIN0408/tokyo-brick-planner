@@ -12,7 +12,7 @@
  },
  "maps": {
   "shiba": {
-   "file": "maps/shiba.json?v=0878fd41",
+   "file": "maps/shiba.json?v=57e50d08",
    "bounds": {
     "x0": -1250,
     "x1": 650,
@@ -1593,5 +1593,5 @@
    886
   ]
  },
- "version": "my94shrs"
+ "version": "my97e6ww"
 }
